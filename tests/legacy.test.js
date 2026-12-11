@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {renderLegacy} from '../src/lib/legacy.js';
+const rows=JSON.parse(readFileSync(new URL('../migration/legacy-cases.json',import.meta.url)));
+test('all legacy layouts render with original structural elements',()=>{for(const r of rows){const html=renderLegacy(r.legacyLayout);assert.match(html,/<main id="main">/);assert.match(html,/<table>/);assert.match(html,/<details open>/);assert.match(html,/<aside class="sidecard">/);}});
+test('legacy renderer escapes text and rejects unsafe links and tags',()=>{const root={tag:'main',depth:0};assert.match(renderLegacy([root,{tag:'text',depth:1,text:'<script>'}]),/&lt;script&gt;/);assert.throws(()=>renderLegacy([root,{tag:'a',depth:1,href:'javascript:alert(1)'}]));assert.throws(()=>renderLegacy([root,{tag:'script',depth:1}]));});

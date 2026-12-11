@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work — case notes by Orobosa Omoregie</title>
+  <meta name="description" content="Case notes on personal and professional systems: architecture, data models, trade-offs, measured outcomes, and retrospectives.">
+  <meta name="author" content="Orobosa Omoregie">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Work — case notes by Orobosa Omoregie">
+  <meta property="og:description" content="Architecture, data models, trade-offs, outcomes, and what I would change.">
+  <meta property="og:url" content="">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1c1915">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/index.html">
+      <span class="mark" aria-hidden="true">OO</span>
+      <span class="brand-name">Orobosa Omoregie<small>San Francisco</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" data-nav aria-label="Primary">
+      <a href="/work.html" aria-current="page">Work</a>
+      <a href="/notes.html">Notes</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <header class="page-hero">
+        <p class="crumb">Work</p>
+        <h1>Case notes</h1>
+        <p class="lede">Each note follows the same path: the decision, the options, the architecture, the data, the outcome, and the change I would make with the same constraints. Personal projects go deep. Employer systems stay at the boundary I can discuss.</p>
+      </header>
+      <div class="entry-list">
+        <a class="entry" href="/work/security-sip.html">
+          <div><time datetime="2025-11">Nov 2025</time><br><span class="tag measured">Measured</span></div>
+          <div>
+            <h3>Security SIP</h3>
+            <p>Headless content for a cybersecurity blog, then a remediation pass on the repository. The risk that mattered was credential residue, not the choice of CSS framework.</p>
+          </div>
+          <span class="meta">Read the note</span>
+        </a>
+        <a class="entry" href="/work/suplg.html">
+          <div><time datetime="2025-01">Jan 2025</time><br><span class="tag target">Design target</span></div>
+          <div>
+            <h3>Smart Used Parts Listing Generator</h3>
+            <p>VIN decode, structured part data, generated copy, and a price band. Specified as a full system. Built, so far, as the storefront and mocked routes. The timer has not been run on a real listing.</p>
+          </div>
+          <span class="meta">Read the note</span>
+        </a>
+        <a class="entry" href="/work/production-systems.html">
+          <div><time datetime="2017">2017–2024</time><br><span class="tag note">Employment</span></div>
+          <div>
+            <h3>Authentic8 and Orion Labs</h3>
+            <p>Extending a browser product in place. Replacing a scatter of lambdas with an internal API so customer operations had one contract.</p>
+          </div>
+          <span class="meta">Read the note</span>
+        </a>
+      </div>
+      <section class="section">
+        <h2>How to read a number</h2>
+        <div class="questions">
+          <details open>
+            <summary>What does “measured” mean on this site?</summary>
+            <p>A result I recorded while doing the work: secrets removed from a tree, a test database that took more load, a training document that shortened onboarding. It is not a benchmark I ran for the sake of a chart.</p>
+          </details>
+          <details>
+            <summary>What does “design target” mean?</summary>
+            <p>A constraint the design was built to hit, stated before production traffic existed. I keep it visible so the goal is falsifiable later. I do not convert it into a result.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p>Orobosa Omoregie · San Francisco</p>
+      <div class="footer-links">
+        <a href="mailto:orobosa@gmail.com">Email</a>
+        <a href="https://github.com/bosaio">GitHub</a>
+        <a href="/notes.html">Notes</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/site.js"></script>
+</body>
+</html>

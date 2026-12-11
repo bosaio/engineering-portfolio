@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cost per successful task — a note by Orobosa Omoregie</title>
+  <meta name="description" content="Token price and model latency are the wrong invoices. Measure the cost and the time of an accepted result, including human repair and retries.">
+  <meta name="author" content="Orobosa Omoregie">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cost per successful task">
+  <meta property="og:description" content="The number that survives a budget meeting is the cost of a finished, accepted result.">
+  <meta property="og:url" content="">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1c1915">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Cost per successful task",
+    "datePublished": "2026-10-02",
+    "dateModified": "2026-12-04",
+    "author": { "@type": "Person", "name": "Orobosa Omoregie" },
+    "description": "Price the accepted result, including retries and human repair, not the token.",
+    "url": ""
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/index.html">
+      <span class="mark" aria-hidden="true">OO</span>
+      <span class="brand-name">Orobosa Omoregie<small>San Francisco</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" data-nav aria-label="Primary">
+      <a href="/work.html">Work</a>
+      <a href="/notes.html" aria-current="page">Notes</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <header class="page-hero">
+        <p class="crumb"><a href="/notes.html">Notes</a> · 2 Oct 2026</p>
+        <h1>Cost per successful task</h1>
+        <p class="lede">A cheap model that fails and gets called again is an expensive model. The invoice that matters is the accepted result, not the token.</p>
+      </header>
+      <div class="layout">
+        <article class="prose">
+          <p>Teams I talk to can tell me the price per million tokens and the median latency of the model endpoint. They often cannot tell me what fraction of generations a person kept, how many times the same input was sent, or how long the whole job took once the human started fixing it. Those three numbers are the system. The endpoint metric is a part.</p>
+          <p>I use a plain definition. A successful task is one a specified person accepts without starting over. For the listing generator, that person is a seller who pastes the text. For a security review, it is a finding a human confirms and a change that lands. For a support tool, it is the case closed with the right account, not the moment the API returned 200. Cost per successful task is everything you spent to get there, divided by how many of those acceptances you got.</p>
+          <h2>What goes in the numerator</h2>
+          <ul>
+            <li>Model calls, including the retries and the abandoned drafts. The draft nobody pasted still cost money.</li>
+            <li>The other paid hops: a commercial VIN decode, a market-data lookup, a log vendor, an eval run.</li>
+            <li>Human minutes, if you are honest enough to price them. A two-minute target that hides eight minutes of repair is a slower process than the template it replaced.</li>
+            <li>Failure load. A support engineer re-running a job at 11 p.m. is part of the unit cost even if finance files it under salary.</li>
+          </ul>
+          <p>What I leave out, on purpose, is the cost of the demo. A hero generation you ran for a slide is not the steady state. Mixing it in makes the average look either magical or doomed, depending on which day you exported.</p>
+          <h2>Latency is a stack, not a model card</h2>
+          <p>People quote time-to-first-token because it is easy to measure and it flatters a streaming UI. Users experience time-to-accepted-result. On a listing flow that is decode, plus generation, plus reading, plus the correction when the trim is wrong, plus a second generation if you were careless enough to require one. Streaming the wrong paragraph quickly is not a latency win. It is a faster way to spend the seller’s attention.</p>
+          <p>Cold starts belong in the same stack. A serverless route that is cheap at rest and slow on the first call of the morning will miss a “feels instant” promise even when the model is fast. I accepted that trade-off for an MVP route handler because the volume is one seller. I would not accept it for a support tool in the middle of a shift. The Orion migration off scattered lambdas was partly this argument: uneven starts and invisible hops, versus one service whose tail you can own. I still will not invent the millisecond delta. The shape of the cost was the lesson.</p>
+          <h2>A stricter schema often beats a cheaper model</h2>
+          <p>The fashionable move is to drop a generation onto a smaller model and call the savings a strategy. If the smaller model misses a required field, you add a retry, then a repair prompt, then a human. I have more faith in a schema that refuses to call the model until the vehicle record is complete. The call you do not make is the cheapest call. It is also the one that does not hallucinate a drivetrain.</p>
+          <p>This is why the <a href="/work/suplg.html">listing data model</a> stores engine, transmission, and drivetrain as columns, and why the questions list is the only JSON blob. The columns are the constraint. The model writes around them. If I ever publish a cost number for that product, it will be dollars and minutes per pasted listing, next to the fraction of drafts that were edited field-by-field. Token spend without that fraction is a vanity metric. I do not have the fraction yet. The routes are mocked. Saying so is cheaper than fabricating a chart.</p>
+          <h2>Security has the same unit</h2>
+          <p>A scanner that emits a thousand findings has not done a thousand tasks. The task is a finding someone can act on, or a clean bill a reviewer trusts. Noise has a cost: analyst time, ignored alerts, and the day a real secret rides past a team that learned to skim. When I cleared hardcoded identifiers out of the <a href="/work/security-sip.html">Security SIP</a> tree, the successful task was specific. The files that were about to become public no longer contained live credentials. One session. A before and an after I could search for. I trust that kind of unit more than a coverage percentage I did not define.</p>
+          <p>Earlier in my career the units were just as plain, and they were measured. A test database that could take 50% more load. Training notes that cut onboarding time by about 45%, and in one research handoff by about half. Data collection that doubled after the protocol changed. None of those were model problems. They cured me of abstract efficiency. Efficiency is a denominator you can point at.</p>
+          <blockquote>If you cannot name the accepted result, you cannot say the system is cheap.</blockquote>
+          <h2>What I would put on a dashboard</h2>
+          <p>Four numbers, for a week, for one workflow. Attempts. Acceptances. Median minutes from start to acceptance. Spend, all in, divided by acceptances. If acceptances are zero, the dashboard should say zero and stop. A cost-per-token tile beside a zero is how a project looks healthy while nobody finishes the job.</p>
+          <p>I would review the edited cases, not the average. The <code>listing_edits</code> table is that review waiting to exist: old value, new value, field name. The rows where a human rewrote the compatibility line are the model’s real grade. Average latency will not show them.</p>
+          <h2>If you were about to ask</h2>
+          <div class="questions">
+            <details open>
+              <summary>Is this just “quality over cost”?</summary>
+              <p>No. Quality is vague. An acceptance is a behavior: pasted, merged, closed, confirmed. You can count it. You can be wrong about the definition, which is useful, because then you fix the definition instead of the adjective.</p>
+            </details>
+            <details>
+              <summary>Should human time be in the cost?</summary>
+              <p>Yes, when the human is part of the designed workflow. If you hide it, a slow reviewer looks like a fast model. Price it approximately if you must. Omitting it is the larger error.</p>
+            </details>
+            <details>
+              <summary>What about tasks with no user, like a batch job?</summary>
+              <p>Define acceptance as the downstream check that would cause a rerun. A batch that “finishes” and gets thrown out failed. Count the rerun in the numerator. The absence of a user is not the absence of a standard.</p>
+            </details>
+          </div>
+        </article>
+        <aside class="sidecard">
+          <h2>Related</h2>
+          <ul>
+            <li><a href="/work/suplg.html">What has not been timed</a></li>
+            <li><a href="/notes/agents-are-a-control-problem.html">Control, not autonomy</a></li>
+            <li><a href="/about.html">Older measured outcomes</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p>Orobosa Omoregie · Note</p>
+      <div class="footer-links"><a href="/notes.html">All notes</a></div>
+    </div>
+  </footer>
+  <script src="/js/site.js"></script>
+</body>
+</html>

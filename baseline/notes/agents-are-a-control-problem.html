@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agents are a control problem — a note by Orobosa Omoregie</title>
+  <meta name="description" content="An independent take: agent products fail on authority, stop conditions, and spend, not on whether the model can talk. What to require before adding a tool loop.">
+  <meta name="author" content="Orobosa Omoregie">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Agents are a control problem">
+  <meta property="og:description" content="If you cannot name the tools, the budget, and the stop condition, you do not have an agent. You have a prompt with a credit card.">
+  <meta property="og:url" content="">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1c1915">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Agents are a control problem",
+    "description": "Authority, stop conditions, and spend are the scarce parts of an agent system.",
+    "author": { "@type": "Person", "name": "Orobosa Omoregie" },
+    "datePublished": "2026-11-12",
+    "dateModified": "2026-12-04",
+    "url": "",
+    "articleSection": "AI"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/index.html">
+      <span class="mark" aria-hidden="true">OO</span>
+      <span class="brand-name">Orobosa Omoregie<small>San Francisco</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" data-nav aria-label="Primary">
+      <a href="/work.html">Work</a>
+      <a href="/notes.html" aria-current="page">Notes</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <header class="page-hero">
+        <p class="crumb"><a href="/notes.html">Notes</a> · 12 Nov 2026</p>
+        <h1>Agents are a control problem</h1>
+        <p class="lede">The model got good enough that the failure moved. It now sits in what the loop is allowed to call, how much it may spend, and who notices when it will not stop.</p>
+      </header>
+      <div class="layout">
+        <article class="prose">
+          <p>I keep hearing “agent” used as a mood. A chat box that can touch tools. A demo that books a flight, opens a pull request, or reads a customer’s email and sounds pleased with itself. The mood is not an architecture. An architecture has a list.</p>
+          <p>The list is short. Which tools exist. What arguments they accept. What they are forbidden to do even if the model asks in a polite paragraph. What state is hard to undo: a sent email, a merged change, a payment, a deleted row, a secret written to a log. What the budget is, in tokens and in tool calls and in minutes. What sentence ends the loop. Who is notified when that sentence never arrives.</p>
+          <p>If the design doc cannot answer those, the team does not have an agent. It has a prompt with a credit card and a broader blast radius than the feature it replaced. I have built the non-agent version of this on purpose. In the <a href="/work/suplg.html">used-parts listing tool</a>, the model is allowed to write prose from fields a decoder or a human already set. It is not allowed to browse the web for a price, invent an engine code, or keep retrying until the paragraph “feels” done. That is a boring boundary. Boring is the point. The product fails in a way a seller can see: a wrong trim, sitting in a field, waiting for an edit.</p>
+          <h2>The trend I do not buy</h2>
+          <p>The trend says autonomy is the feature, and a human in the loop is training wheels you remove after the pilot. I think that gets the scarce resource backwards. Judgment about irreversible actions is still scarce. Generating a plausible next step is not. Taking the human off the irreversible step does not make the system mature. It makes the incident report shorter, because nobody remembers approving the action. They approved a vibe six weeks earlier.</p>
+          <p>There is a matching security version of the same pitch. “Let it investigate.” Investigation tools are how analysts move. They are also how an automated loop exfiltrates, locks accounts, or pages a customer at 2 a.m. because a regex matched. A cybersecurity analyst who hands an agent the SIEM, the ticketing system, and the mail gateway has not automated analysis. They have automated authority. I want the opposite order: the agent drafts, the analyst sends. The draft can be wrong at machine speed. The send should still be a human verb until the reversal story is dull.</p>
+          <h2>What I require before I add a tool loop</h2>
+          <ul>
+            <li>The task is repetitive enough that a person is currently doing the same clicks. If it happens twice a month, a script or a form is enough.</li>
+            <li>The blast radius of a wrong call is reversible, or the call stops in front of a person. Reversible means you can name the undo, not that you feel confident.</li>
+            <li>The stop condition fits in one sentence a reviewer can test. “Until the listing validates” is a stop. “Until the task is complete” is a loop.</li>
+            <li>There is a budget that fails closed. When the budget trips, the system halts and records the last tool call. It does not ask the model whether it should continue.</li>
+            <li>Tool schemas reject extra arguments. Free-text tools that take a URL, a shell string, or a SQL fragment are not tools. They are a second user.</li>
+          </ul>
+          <p>Web application work prepared me for this more than model work did. At Orion, a scatter of lambdas was already an authority problem: each function decided, quietly, what a support action meant. Pulling that into <a href="/work/production-systems.html">one internal API</a> was a control decision dressed up as a migration. Agents replay that story with a less predictable client. You still want one contract. You want it narrower than the model’s imagination.</p>
+          <h2>Latency and cost, said plainly</h2>
+          <p>An agent feels slow for structural reasons. Every extra tool call is a round trip plus a model turn. A three-step task that a form would finish in one submit becomes six model waits, and the user cannot tell progress from thrash. Teams then buy a faster model. Sometimes they needed fewer steps. I would rather publish “tool calls per accepted result” than another leaderboard screenshot. The companion note is <a href="/notes/cost-of-a-successful-task.html">cost per successful task</a>. An agent that retries is a billing strategy that happens to look like intelligence.</p>
+          <blockquote>Autonomy is not a quality score. It is a permissions change.</blockquote>
+          <h2>What I would change in the industry pitch</h2>
+          <p>Stop demoing the happy path where the model picks the right tool on the first try. Demo the refusal. Show the budget halt. Show the argument the schema rejected. Show the human gate on the one action you cannot undo. If those screens are embarrassing, the product is not ready, and the essay about “the era of agents” can wait.</p>
+          <p>I am an enthusiast for the capability. I am not an enthusiast for unmarked authority. The web developer in me still wants a screen where a person finishes a job. The analyst in me wants that screen to be the control, not the souvenir.</p>
+          <h2>If you were about to ask</h2>
+          <div class="questions">
+            <details open>
+              <summary>Are you against agents?</summary>
+              <p>I am against unnamed ones. A bounded tool loop with a budget and a stop condition is ordinary software. I will build that. I will not call a chat log an operating plan.</p>
+            </details>
+            <details>
+              <summary>Where should the human sit?</summary>
+              <p>On state that is hard to undo, and on any action that spends someone else’s money or reputation. Drafting, sorting, and extracting fields can run. Sending, paying, deleting, merging, and rotating credentials wait.</p>
+            </details>
+            <details>
+              <summary>Does this apply to a single API call with no tools?</summary>
+              <p>That is not an agent. It is a function with a strange runtime. Hold it to the same evaluation as any other function: schema in, schema out, timeout, price, and a test for the failure you have actually seen. Do not import agent vocabulary to make the function sound larger.</p>
+            </details>
+          </div>
+        </article>
+        <aside class="sidecard">
+          <h2>Related</h2>
+          <ul>
+            <li><a href="/work/suplg.html">Listing generator</a></li>
+            <li><a href="/notes/cost-of-a-successful-task.html">Cost per successful task</a></li>
+            <li><a href="/work/production-systems.html">Internal API</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p>Orobosa Omoregie · Note</p>
+      <div class="footer-links"><a href="/notes.html">All notes</a></div>
+    </div>
+  </footer>
+  <script src="/js/site.js"></script>
+</body>
+</html>

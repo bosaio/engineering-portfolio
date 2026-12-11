@@ -1,0 +1,4832 @@
+[
+  {
+    "_id": "caseStudy.security-sip",
+    "slug": "security-sip",
+    "legacyLayout": [
+      {
+        "_type": "legacyNode",
+        "_key": "n0",
+        "depth": 0,
+        "tag": "main",
+        "anchor": "main"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n1",
+        "depth": 1,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n2",
+        "depth": 1,
+        "tag": "div",
+        "cssClass": "wrap"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n3",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n4",
+        "depth": 2,
+        "tag": "header",
+        "cssClass": "page-hero"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n5",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n6",
+        "depth": 3,
+        "tag": "p",
+        "cssClass": "crumb"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n7",
+        "depth": 4,
+        "tag": "a",
+        "href": "/work.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n8",
+        "depth": 5,
+        "tag": "text",
+        "text": "Work"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n9",
+        "depth": 4,
+        "tag": "text",
+        "text": " · Case note"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n10",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n11",
+        "depth": 3,
+        "tag": "h1"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n12",
+        "depth": 4,
+        "tag": "text",
+        "text": "Security SIP: the repository was the system under test"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n13",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n14",
+        "depth": 3,
+        "tag": "p",
+        "cssClass": "lede"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n15",
+        "depth": 4,
+        "tag": "text",
+        "text": "A cybersecurity blog is a poor place to teach caution and then commit the project identifier, a sample admin password, and a compiled build. I built the publishing system, then I audited the tree I was about to share."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n16",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n17",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n18",
+        "depth": 2,
+        "tag": "div",
+        "cssClass": "metrics",
+        "ariaLabel": "Recorded outcomes"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n19",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n20",
+        "depth": 3,
+        "tag": "div",
+        "cssClass": "metric"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n21",
+        "depth": 4,
+        "tag": "b"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n22",
+        "depth": 5,
+        "tag": "text",
+        "text": "Critical"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n23",
+        "depth": 4,
+        "tag": "span"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n24",
+        "depth": 5,
+        "tag": "text",
+        "text": "Starting risk: real project identifiers hardcoded in config, client code, and the README."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n25",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n26",
+        "depth": 3,
+        "tag": "div",
+        "cssClass": "metric"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n27",
+        "depth": 4,
+        "tag": "b"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n28",
+        "depth": 5,
+        "tag": "text",
+        "text": "None left"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n29",
+        "depth": 4,
+        "tag": "span"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n30",
+        "depth": 5,
+        "tag": "text",
+        "text": "Ending state of that review: no live credentials remaining in the files that were going to be public."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n31",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n32",
+        "depth": 3,
+        "tag": "div",
+        "cssClass": "metric"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n33",
+        "depth": 4,
+        "tag": "b"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n34",
+        "depth": 5,
+        "tag": "text",
+        "text": "1 pass"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n35",
+        "depth": 4,
+        "tag": "span"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n36",
+        "depth": 5,
+        "tag": "text",
+        "text": "The remediation was a single working session, not a quarter-long program. The defects were ordinary and local."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n37",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n38",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n39",
+        "depth": 2,
+        "tag": "p",
+        "cssClass": "caption"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n40",
+        "depth": 3,
+        "tag": "text",
+        "text": "Measured against the repository, by inspection, during that review. This is not a third-party certification and it is not a claim about hosted production traffic."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n41",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n42",
+        "depth": 2,
+        "tag": "div",
+        "cssClass": "layout"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n43",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n44",
+        "depth": 3,
+        "tag": "article",
+        "cssClass": "prose"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n45",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n46",
+        "depth": 4,
+        "tag": "h2",
+        "anchor": "decision"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n47",
+        "depth": 5,
+        "tag": "text",
+        "text": "The decision"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n48",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n49",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n50",
+        "depth": 5,
+        "tag": "text",
+        "text": "I wanted a place to write about security that an editor could use without opening a pull request, with images that did not require a hand-rolled pipeline, and with URLs a search engine could index. The blog’s subject made one extra requirement non-negotiable: the repo had to be safe to publish. A write-up about credential hygiene that contains a credential is the whole lesson, failed."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n51",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n52",
+        "depth": 4,
+        "tag": "h2",
+        "anchor": "options"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n53",
+        "depth": 5,
+        "tag": "text",
+        "text": "Options I actually weighed"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n54",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n55",
+        "depth": 4,
+        "tag": "table"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n56",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n57",
+        "depth": 5,
+        "tag": "thead"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n58",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n59",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n60",
+        "depth": 7,
+        "tag": "th"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n61",
+        "depth": 8,
+        "tag": "text",
+        "text": "Option"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n62",
+        "depth": 7,
+        "tag": "th"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n63",
+        "depth": 8,
+        "tag": "text",
+        "text": "Why it was attractive"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n64",
+        "depth": 7,
+        "tag": "th"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n65",
+        "depth": 8,
+        "tag": "text",
+        "text": "Why I did not stop there"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n66",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n67",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n68",
+        "depth": 5,
+        "tag": "tbody"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n69",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n70",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n71",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n72",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n73",
+        "depth": 8,
+        "tag": "text",
+        "text": "Markdown in git, like this portfolio"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n74",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n75",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n76",
+        "depth": 8,
+        "tag": "text",
+        "text": "No vendor, no secret to leak, diffs are the history."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n77",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n78",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n79",
+        "depth": 8,
+        "tag": "text",
+        "text": "Fine for a single author who already lives in the repo. Weak once drafts, media, and a non-developer editor show up."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n80",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n81",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n82",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n83",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n84",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n85",
+        "depth": 8,
+        "tag": "text",
+        "text": "Next.js plus a headless CMS"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n86",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n87",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n88",
+        "depth": 8,
+        "tag": "text",
+        "text": "A studio for posts, categories, tags, and authors. The site can stay a set of pages."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n89",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n90",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n91",
+        "depth": 8,
+        "tag": "text",
+        "text": "A project id, a dataset name, and a token now exist. The token is a secret. The project id feels public and then gets copied everywhere, including fallback strings."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n92",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n93",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n94",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n95",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n96",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n97",
+        "depth": 8,
+        "tag": "text",
+        "text": "A hosted blog platform"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n98",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n99",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n100",
+        "depth": 8,
+        "tag": "text",
+        "text": "Publishing is solved on day one."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n101",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n102",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n103",
+        "depth": 8,
+        "tag": "text",
+        "text": "I would be writing a case study about someone else’s architecture. The point was to own the content model and the deploy."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n104",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n105",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n106",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n107",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n108",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n109",
+        "depth": 5,
+        "tag": "text",
+        "text": "I chose Next.js 15 on the App Router, TypeScript, Tailwind, and Sanity. Hosting was planned for Vercel. That stack is ordinary on purpose. The interesting trade-off was not the component library. It was where content lives, and which values are allowed to exist in git."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n110",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n111",
+        "depth": 4,
+        "tag": "h2",
+        "anchor": "architecture"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n112",
+        "depth": 5,
+        "tag": "text",
+        "text": "Architecture"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n113",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n114",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n115",
+        "depth": 5,
+        "tag": "text",
+        "text": "The browser app reads published content through the Sanity client. Sanity Studio is the writing surface, runnable beside the app or on its own port. Pages stay in the Next.js app so routing, metadata, and the document outline remain mine. I did not put a second database in front of Sanity. Two sources of truth for a post is how drafts diverge and how a “quick cache” becomes the bug you cannot explain."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n116",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n117",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n118",
+        "depth": 5,
+        "tag": "text",
+        "text": "The cost of that choice is a network hop on each content read, a vendor, and a client that will over-fetch if the query asks for the whole post when the index needs a title, a date, and an excerpt. The latency that matters is time-to-first-readable-article, not the studio’s save time. Image handling stays on the CMS so I am not operating an upload server for a blog."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n119",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n120",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n121",
+        "depth": 5,
+        "tag": "text",
+        "text": "Environment variables are the contract: project id and dataset for the client, token only on the server side that needs to write. A public project id is not a password, and it is still a locator. Sprinkling the real value through five files, plus a "
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n122",
+        "depth": 5,
+        "tag": "code"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n123",
+        "depth": 6,
+        "tag": "text",
+        "text": "|| \"actual-id\""
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n124",
+        "depth": 5,
+        "tag": "text",
+        "text": " fallback, means a missing env file silently binds production code to a real project. An empty fallback fails in a confusing way later. The stricter rule, which I want in the retrospect, is to refuse to boot when the variable is absent."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n125",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n126",
+        "depth": 4,
+        "tag": "h2",
+        "anchor": "data-model"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n127",
+        "depth": 5,
+        "tag": "text",
+        "text": "Data model"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n128",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n129",
+        "depth": 4,
+        "tag": "pre",
+        "cssClass": "model"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n130",
+        "depth": 5,
+        "tag": "code"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n131",
+        "depth": 6,
+        "tag": "text",
+        "text": "Post\n  title, slug, excerpt, body\n  author → User\n  category → Category\n  tags → Tag[]\n  status\n\nCategory   name, description, color, icon\nTag        name, description, color\nUser       name, email, bio, role, social links"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n132",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n133",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n134",
+        "depth": 5,
+        "tag": "text",
+        "text": "Status is on the post because “in the CMS” and “on the public site” are different states. Publishing is an explicit transition, not a side effect of saving a draft. Email on the user type is the field I would revisit first: an author record does not need a mailbox in the document that gets queried to the client. A display name and a URL are enough for a byline. The email belongs in the studio’s private fields or nowhere."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n135",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n136",
+        "depth": 4,
+        "tag": "h2",
+        "anchor": "review"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n137",
+        "depth": 5,
+        "tag": "text",
+        "text": "What the review found"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n138",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n139",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n140",
+        "depth": 5,
+        "tag": "text",
+        "text": "Before the tree was fit to share, the review found four classes of problem:"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n141",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n142",
+        "depth": 4,
+        "tag": "ul"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n143",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n144",
+        "depth": 5,
+        "tag": "li"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n145",
+        "depth": 6,
+        "tag": "text",
+        "text": "The Sanity project id hardcoded in the client config, the studio config, the root config, the README, and the deploy guide."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n146",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n147",
+        "depth": 5,
+        "tag": "li"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n148",
+        "depth": 6,
+        "tag": "text",
+        "text": "A default password, "
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n149",
+        "depth": 6,
+        "tag": "code"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n150",
+        "depth": 7,
+        "tag": "text",
+        "text": "admin123"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n151",
+        "depth": 6,
+        "tag": "text",
+        "text": ", written into the setup guide. Documentation is an attack surface. People deploy the example."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n152",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n153",
+        "depth": 5,
+        "tag": "li"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n154",
+        "depth": 6,
+        "tag": "text",
+        "text": "Environment examples and code fallbacks that contained a real-looking value instead of an obvious placeholder."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n155",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n156",
+        "depth": 5,
+        "tag": "li"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n157",
+        "depth": 6,
+        "tag": "text",
+        "text": "Compiled "
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n158",
+        "depth": 6,
+        "tag": "code"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n159",
+        "depth": 7,
+        "tag": "text",
+        "text": ".next"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n160",
+        "depth": 6,
+        "tag": "text",
+        "text": " output in the tree, which keeps whatever the build saw."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n161",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n162",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n163",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n164",
+        "depth": 5,
+        "tag": "text",
+        "text": "The fix was dull, which is the compliment. Placeholders only in committed examples. Real values only in untracked local env files. Gitignore covering those files and the build output. No fallback that reintroduces an identifier. The build directories came out of the tree. After that pass, a search of the files intended for GitHub no longer turned up live credentials. That is the measured outcome. It does not prove the hosted project was configured correctly. It proves the artifact I was about to publish had stopped carrying the secret."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n165",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n166",
+        "depth": 4,
+        "tag": "h2",
+        "anchor": "retrospect"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n167",
+        "depth": 5,
+        "tag": "text",
+        "text": "In retrospect"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n168",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n169",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n170",
+        "depth": 5,
+        "tag": "text",
+        "text": "I would have written the secret policy before the first Sanity init, not after the README existed. Initializing a CMS and then “cleaning up” trains the real id into muscle memory. I would also have kept this portfolio’s shape — HTML files in git — as the default for any blog where I am the only author. Sanity earns its fee when a second person publishes. I was optimizing for an editor I did not yet have, and paying for that optimism with a secret-management problem."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n171",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n172",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n173",
+        "depth": 5,
+        "tag": "text",
+        "text": "I would fail the build on a missing project id instead of rendering a broken client. And I would treat every guide as code: if a sample password is realistic, someone will use it. The sample should be obviously fake, or the guide should refuse to continue until the operator sets one."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n174",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n175",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n176",
+        "depth": 5,
+        "tag": "text",
+        "text": "Related: "
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n177",
+        "depth": 5,
+        "tag": "a",
+        "href": "/notes/write-the-answer-first.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n178",
+        "depth": 6,
+        "tag": "text",
+        "text": "write the answer before the architecture"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n179",
+        "depth": 5,
+        "tag": "text",
+        "text": ", and the cost argument in "
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n180",
+        "depth": 5,
+        "tag": "a",
+        "href": "/notes/cost-of-a-successful-task.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n181",
+        "depth": 6,
+        "tag": "text",
+        "text": "cost per successful task"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n182",
+        "depth": 5,
+        "tag": "text",
+        "text": ". A blog post that cannot be published because the repo is unsafe has an infinite cost per article."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n183",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n184",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n185",
+        "depth": 5,
+        "tag": "text",
+        "text": "If you were about to ask"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n186",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n187",
+        "depth": 4,
+        "tag": "div",
+        "cssClass": "questions"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n188",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n189",
+        "depth": 5,
+        "tag": "details",
+        "expanded": true
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n190",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n191",
+        "depth": 6,
+        "tag": "summary"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n192",
+        "depth": 7,
+        "tag": "text",
+        "text": "Is a Sanity project id a secret?"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n193",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n194",
+        "depth": 6,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n195",
+        "depth": 7,
+        "tag": "text",
+        "text": "It identifies a project. Treat the write token as a secret. Treat the project id as something you still do not hardcode into fallbacks, sample env files, and generated docs, because those copies drift and they point an attacker at a real dataset. The dataset’s privacy depends on the API rules, not on obscurity."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n196",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n197",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n198",
+        "depth": 5,
+        "tag": "details"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n199",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n200",
+        "depth": 6,
+        "tag": "summary"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n201",
+        "depth": 7,
+        "tag": "text",
+        "text": "Why not MDX if you now prefer files in git?"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n202",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n203",
+        "depth": 6,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n204",
+        "depth": 7,
+        "tag": "text",
+        "text": "For this portfolio, yes. For Security SIP, the studio was the product decision: categories, tags, authors, and draft versus published as data, edited outside a deploy. I still think that model is right for a multi-author desk. It was early for a single-author one."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n205",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n206",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n207",
+        "depth": 5,
+        "tag": "details"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n208",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n209",
+        "depth": 6,
+        "tag": "summary"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n210",
+        "depth": 7,
+        "tag": "text",
+        "text": "Did you measure page latency?"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n211",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n212",
+        "depth": 6,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n213",
+        "depth": 7,
+        "tag": "text",
+        "text": "No production percentile is claimed. The latency I refused was the self-inflicted kind: shipping a client that cannot tell a missing configuration from a slow API. Perceived speed for a blog is mostly “the HTML arrived and the article is in it.” A headless fetch on every request needs a cache story before I would quote a number."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n214",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n215",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n216",
+        "depth": 5,
+        "tag": "details"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n217",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n218",
+        "depth": 6,
+        "tag": "summary"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n219",
+        "depth": 7,
+        "tag": "text",
+        "text": "What should a reader copy from this?"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n220",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n221",
+        "depth": 6,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n222",
+        "depth": 7,
+        "tag": "text",
+        "text": "Search the tree for the values you think are only on your laptop. Include the docs. Include the build output. The framework choice will not save you from a string you pasted twice."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n223",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n224",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n225",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n226",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n227",
+        "depth": 3,
+        "tag": "aside",
+        "cssClass": "sidecard"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n228",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n229",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n230",
+        "depth": 5,
+        "tag": "text",
+        "text": "On this page"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n231",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n232",
+        "depth": 4,
+        "tag": "ol"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n233",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n234",
+        "depth": 5,
+        "tag": "li"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n235",
+        "depth": 6,
+        "tag": "a",
+        "href": "#decision"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n236",
+        "depth": 7,
+        "tag": "text",
+        "text": "Decision"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n237",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n238",
+        "depth": 5,
+        "tag": "li"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n239",
+        "depth": 6,
+        "tag": "a",
+        "href": "#options"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n240",
+        "depth": 7,
+        "tag": "text",
+        "text": "Options"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n241",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n242",
+        "depth": 5,
+        "tag": "li"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n243",
+        "depth": 6,
+        "tag": "a",
+        "href": "#architecture"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n244",
+        "depth": 7,
+        "tag": "text",
+        "text": "Architecture"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n245",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n246",
+        "depth": 5,
+        "tag": "li"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n247",
+        "depth": 6,
+        "tag": "a",
+        "href": "#data-model"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n248",
+        "depth": 7,
+        "tag": "text",
+        "text": "Data model"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n249",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n250",
+        "depth": 5,
+        "tag": "li"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n251",
+        "depth": 6,
+        "tag": "a",
+        "href": "#review"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n252",
+        "depth": 7,
+        "tag": "text",
+        "text": "Review"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n253",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n254",
+        "depth": 5,
+        "tag": "li"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n255",
+        "depth": 6,
+        "tag": "a",
+        "href": "#retrospect"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n256",
+        "depth": 7,
+        "tag": "text",
+        "text": "Retrospect"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n257",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n258",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n259",
+        "depth": 4,
+        "tag": "p",
+        "cssClass": "meta"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n260",
+        "depth": 5,
+        "tag": "text",
+        "text": "Stack"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n261",
+        "depth": 5,
+        "tag": "br"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n262",
+        "depth": 5,
+        "tag": "text",
+        "text": "Next.js 15 · TypeScript · Tailwind · Sanity"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n263",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n264",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n265",
+        "depth": 5,
+        "tag": "a",
+        "href": "/work/suplg.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n266",
+        "depth": 6,
+        "tag": "text",
+        "text": "Next case note →"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n267",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n268",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n269",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n270",
+        "depth": 1,
+        "tag": "text",
+        "text": "\n"
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy.production-systems",
+    "slug": "production-systems",
+    "legacyLayout": [
+      {
+        "_type": "legacyNode",
+        "_key": "n0",
+        "depth": 0,
+        "tag": "main",
+        "anchor": "main"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n1",
+        "depth": 1,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n2",
+        "depth": 1,
+        "tag": "div",
+        "cssClass": "wrap"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n3",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n4",
+        "depth": 2,
+        "tag": "header",
+        "cssClass": "page-hero"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n5",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n6",
+        "depth": 3,
+        "tag": "p",
+        "cssClass": "crumb"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n7",
+        "depth": 4,
+        "tag": "a",
+        "href": "/work.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n8",
+        "depth": 5,
+        "tag": "text",
+        "text": "Work"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n9",
+        "depth": 4,
+        "tag": "text",
+        "text": " · Employment"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n10",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n11",
+        "depth": 3,
+        "tag": "h1"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n12",
+        "depth": 4,
+        "tag": "text",
+        "text": "Extend the product the user already has open"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n13",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n14",
+        "depth": 3,
+        "tag": "p",
+        "cssClass": "lede"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n15",
+        "depth": 4,
+        "tag": "text",
+        "text": "Two production stretches, told at the altitude I can defend in public. No internal diagrams, no invented latency, no customer names. The decisions are the part worth keeping."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n16",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n17",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n18",
+        "depth": 2,
+        "tag": "div",
+        "cssClass": "layout"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n19",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n20",
+        "depth": 3,
+        "tag": "article",
+        "cssClass": "prose"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n21",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n22",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n23",
+        "depth": 5,
+        "tag": "text",
+        "text": "Authentic8 — features on a browser, not beside it"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n24",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n25",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n26",
+        "depth": 5,
+        "tag": "text",
+        "text": "From December 2018 I was a software engineer at Authentic8. The product surface I worked on was the browser itself: features and web extensions in JavaScript and Node, on a Chromium platform, including a legacy codebase that already had opinions about sessions, identity, and what a page is allowed to do. I also lived in the ordinary engineering loop of that team: review, and sprint planning that had to say no."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n27",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n28",
+        "depth": 4,
+        "tag": "h3"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n29",
+        "depth": 5,
+        "tag": "text",
+        "text": "The decision"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n30",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n31",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n32",
+        "depth": 5,
+        "tag": "text",
+        "text": "When a customer needs a workflow, the cheap-looking option is a separate web app that asks them to change tabs, accounts, and habits. The option I kept taking was to put the behavior where the work already happened: in the browser session. An extension or a browser feature can see the page the user sees. That proximity is the value. It is also the risk. You have moved closer to credentials, cookies, and navigation. The design review is a privilege review whether or not anyone labels it that way."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n33",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n34",
+        "depth": 4,
+        "tag": "h3"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n35",
+        "depth": 5,
+        "tag": "text",
+        "text": "The trade-off I accepted"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n36",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n37",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n38",
+        "depth": 5,
+        "tag": "text",
+        "text": "Legacy code is slower to change and faster to ship safely than a rewrite that throws away the session model. A rewrite feels like architecture. It is usually a plan to relearn every edge case under a deadline. I learned to budget time for reading the existing path, and to make the new feature look like the old ones so the next reviewer could find it. The cost is aesthetic. The payment is that review stays possible."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n39",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n40",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n41",
+        "depth": 5,
+        "tag": "text",
+        "text": "I do not publish timing numbers from that product. The measurable discipline was elsewhere: a change had to survive review by people who knew the legacy path better than I did. If I could not explain the failure mode, it was not ready. That is a gate, not a metric, and I am not going to pretend it is a percentile."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n42",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n43",
+        "depth": 4,
+        "tag": "h3"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n44",
+        "depth": 5,
+        "tag": "text",
+        "text": "In retrospect"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n45",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n46",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n47",
+        "depth": 5,
+        "tag": "text",
+        "text": "I would have written the threat note in the same patch as the feature note. What the extension can read. What it stores. What happens if the page is hostile. On a browser product those sentences are the design. Leaving them implicit made security a follow-up, and follow-ups lose to the next sprint. The habit I use now, on "
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n48",
+        "depth": 5,
+        "tag": "a",
+        "href": "/work/security-sip.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n49",
+        "depth": 6,
+        "tag": "text",
+        "text": "Security SIP"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n50",
+        "depth": 5,
+        "tag": "text",
+        "text": " and in the "
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n51",
+        "depth": 5,
+        "tag": "a",
+        "href": "/notes/agents-are-a-control-problem.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n52",
+        "depth": 6,
+        "tag": "text",
+        "text": "agent note"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n53",
+        "depth": 5,
+        "tag": "text",
+        "text": ", is the one I wish I had been stricter about then: name the authority before you praise the interface."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n54",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n55",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n56",
+        "depth": 5,
+        "tag": "text",
+        "text": "Orion Labs — one internal API instead of a handful of lambdas"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n57",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n58",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n59",
+        "depth": 5,
+        "tag": "text",
+        "text": "From February 2017 to December 2018 I was a web application engineer at Orion Labs. I built features across three large React, Redux, and Node codebases. The structural change I still think about is smaller than a feature list: lambdas moved onto an internal API written in Python and Flask. Around that boundary I built the company’s first internal tool that customer service and sales actually used widely."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n60",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n61",
+        "depth": 4,
+        "tag": "h3"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n62",
+        "depth": 5,
+        "tag": "text",
+        "text": "The decision"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n63",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n64",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n65",
+        "depth": 5,
+        "tag": "text",
+        "text": "A lambda is a fine place to answer one question once. It is a poor place to be the shared contract for “who is this customer and what are we allowed to do for them.” Each function grows its own auth check, its own logging, its own idea of the payload. Support staff feel that as a tool that sometimes works. Engineers feel it as an incident with no single log line."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n66",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n67",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n68",
+        "depth": 5,
+        "tag": "text",
+        "text": "An internal API is a tax. Someone owns deploys, errors, and the schema. I paid that tax because customer service and sales needed one noun for the account, not a treasure map of functions. Flask was the right weight: a Python service the migration could fit in, without standing up a platform to justify itself. The front ends stayed in React and Redux. The split was deliberate. UI state and the customer contract are different lifetimes. Redux is a reasonable place for the first and a bad source of truth for the second."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n69",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n70",
+        "depth": 4,
+        "tag": "h3"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n71",
+        "depth": 5,
+        "tag": "text",
+        "text": "What I will not invent"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n72",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n73",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n74",
+        "depth": 5,
+        "tag": "text",
+        "text": "I will not quote a latency delta, a dollar figure, or a ticket-deflection rate for that migration. I did not keep a public measurement, and a remembered impression is not a result. What I can say is qualitative and checkable against the kind of system it was: after the move, a support workflow had a service to call and a tool in front of it, instead of a path only the person who wrote the lambda could trace. “Widely used” is the adoption claim I am willing to repeat, because it was the point of the tool and it held."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n75",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n76",
+        "depth": 4,
+        "tag": "h3"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n77",
+        "depth": 5,
+        "tag": "text",
+        "text": "Trade-offs"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n78",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n79",
+        "depth": 4,
+        "tag": "table"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n80",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n81",
+        "depth": 5,
+        "tag": "thead"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n82",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n83",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n84",
+        "depth": 7,
+        "tag": "th"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n85",
+        "depth": 7,
+        "tag": "th"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n86",
+        "depth": 8,
+        "tag": "text",
+        "text": "Lambdas, left in place"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n87",
+        "depth": 7,
+        "tag": "th"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n88",
+        "depth": 8,
+        "tag": "text",
+        "text": "Internal API"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n89",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n90",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n91",
+        "depth": 5,
+        "tag": "tbody"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n92",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n93",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n94",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n95",
+        "depth": 8,
+        "tag": "text",
+        "text": "Time to first endpoint"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n96",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n97",
+        "depth": 8,
+        "tag": "text",
+        "text": "Shorter. One function, one deploy."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n98",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n99",
+        "depth": 8,
+        "tag": "text",
+        "text": "Longer. A service has to exist before the second caller benefits."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n100",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n101",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n102",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n103",
+        "depth": 8,
+        "tag": "text",
+        "text": "Cost shape"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n104",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n105",
+        "depth": 8,
+        "tag": "text",
+        "text": "Cheap while idle, surprising when each workflow is a cold start."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n106",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n107",
+        "depth": 8,
+        "tag": "text",
+        "text": "A process you run even when support is quiet. Predictable, not free."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n108",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n109",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n110",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n111",
+        "depth": 8,
+        "tag": "text",
+        "text": "Latency shape"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n112",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n113",
+        "depth": 8,
+        "tag": "text",
+        "text": "Many small hops, uneven starts."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n114",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n115",
+        "depth": 8,
+        "tag": "text",
+        "text": "One hop you can log. You own the tail."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n116",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n117",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n118",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n119",
+        "depth": 8,
+        "tag": "text",
+        "text": "Change safety"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n120",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n121",
+        "depth": 8,
+        "tag": "text",
+        "text": "Easy to ship a private variation."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n122",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n123",
+        "depth": 8,
+        "tag": "text",
+        "text": "A contract review. Slower, and the tool and the product stop drifting apart."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n124",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n125",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n126",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n127",
+        "depth": 4,
+        "tag": "h3"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n128",
+        "depth": 5,
+        "tag": "text",
+        "text": "In retrospect"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n129",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n130",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n131",
+        "depth": 5,
+        "tag": "text",
+        "text": "I would have defined the support tool’s three screens before migrating the last lambda. The API became real when a person used it every day. Endpoints without a screen are a second backlog. I would also have picked the five fields support needed on the first view and refused the rest until someone asked twice. Internal tools die by becoming admin panels for the entire schema. The first version worked because it was a workflow, not a database browser."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n132",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n133",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n134",
+        "depth": 5,
+        "tag": "text",
+        "text": "The same line shows up in the "
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n135",
+        "depth": 5,
+        "tag": "a",
+        "href": "/work/suplg.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n136",
+        "depth": 6,
+        "tag": "text",
+        "text": "listing generator"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n137",
+        "depth": 5,
+        "tag": "text",
+        "text": ": do not make accounts, caches, and market feeds real until the human task is real. At Orion the human task was already real, which is why the API was worth it and a rewrite of the three front ends was not."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n138",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n139",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n140",
+        "depth": 5,
+        "tag": "text",
+        "text": "If you were about to ask"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n141",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n142",
+        "depth": 4,
+        "tag": "div",
+        "cssClass": "questions"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n143",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n144",
+        "depth": 5,
+        "tag": "details",
+        "expanded": true
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n145",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n146",
+        "depth": 6,
+        "tag": "summary"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n147",
+        "depth": 7,
+        "tag": "text",
+        "text": "Can you show the code?"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n148",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n149",
+        "depth": 6,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n150",
+        "depth": 7,
+        "tag": "text",
+        "text": "No. Those codebases belong to the employers. The personal projects are where schemas and file-level decisions are written down. This page is here so the employment years are not a blank title on a résumé."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n151",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n152",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n153",
+        "depth": 5,
+        "tag": "details"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n154",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n155",
+        "depth": 6,
+        "tag": "summary"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n156",
+        "depth": 7,
+        "tag": "text",
+        "text": "Why call yourself a web application developer and a web development engineer?"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n157",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n158",
+        "depth": 6,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n159",
+        "depth": 7,
+        "tag": "text",
+        "text": "Because both titles were accurate and they were different days. Orion was web applications: React, Redux, Node, an internal tool with screens. Authentic8 was web development on a browser platform: extensions and browser features, JavaScript and Node, close to Chromium. I use both phrases so a reader does not flatten the work into “frontend.”"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n160",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n161",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n162",
+        "depth": 5,
+        "tag": "details"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n163",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n164",
+        "depth": 6,
+        "tag": "summary"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n165",
+        "depth": 7,
+        "tag": "text",
+        "text": "How does this connect to security analysis?"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n166",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n167",
+        "depth": 6,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n168",
+        "depth": 7,
+        "tag": "text",
+        "text": "A browser extension is a privilege decision. An internal API is an authorization decision. I did not hold a separate security-analyst title on those teams. The analysis was part of building the feature. The work I want now names that half of the job instead of leaving it as an unspoken review comment. See "
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n169",
+        "depth": 7,
+        "tag": "a",
+        "href": "/about.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n170",
+        "depth": 8,
+        "tag": "text",
+        "text": "about"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n171",
+        "depth": 7,
+        "tag": "text",
+        "text": "."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n172",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n173",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n174",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n175",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n176",
+        "depth": 3,
+        "tag": "aside",
+        "cssClass": "sidecard"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n177",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n178",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n179",
+        "depth": 5,
+        "tag": "text",
+        "text": "Scope"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n180",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n181",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n182",
+        "depth": 5,
+        "tag": "text",
+        "text": "Employment notes. Decisions and trade-offs only. No customer data, no internal metrics presented as fact."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n183",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n184",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n185",
+        "depth": 5,
+        "tag": "a",
+        "href": "/work/suplg.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n186",
+        "depth": 6,
+        "tag": "text",
+        "text": "← Listing generator"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n187",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n188",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n189",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n190",
+        "depth": 1,
+        "tag": "text",
+        "text": "\n"
+      }
+    ]
+  },
+  {
+    "_id": "caseStudy.suplg",
+    "slug": "suplg",
+    "legacyLayout": [
+      {
+        "_type": "legacyNode",
+        "_key": "n0",
+        "depth": 0,
+        "tag": "main",
+        "anchor": "main"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n1",
+        "depth": 1,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n2",
+        "depth": 1,
+        "tag": "div",
+        "cssClass": "wrap"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n3",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n4",
+        "depth": 2,
+        "tag": "header",
+        "cssClass": "page-hero"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n5",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n6",
+        "depth": 3,
+        "tag": "p",
+        "cssClass": "crumb"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n7",
+        "depth": 4,
+        "tag": "a",
+        "href": "/work.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n8",
+        "depth": 5,
+        "tag": "text",
+        "text": "Work"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n9",
+        "depth": 4,
+        "tag": "text",
+        "text": " · Case note"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n10",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n11",
+        "depth": 3,
+        "tag": "h1"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n12",
+        "depth": 4,
+        "tag": "text",
+        "text": "The listing generator’s product is the record, not the paragraph"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n13",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n14",
+        "depth": 3,
+        "tag": "p",
+        "cssClass": "lede"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n15",
+        "depth": 4,
+        "tag": "text",
+        "text": "Facebook Marketplace will take a block of text from anyone. Buyers of used engines and transmissions get burned by text that sounds sure and is wrong. I specified a tool that would not let the model invent the vehicle."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n16",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n17",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n18",
+        "depth": 2,
+        "tag": "div",
+        "cssClass": "metrics",
+        "ariaLabel": "Targets and status"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n19",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n20",
+        "depth": 3,
+        "tag": "div",
+        "cssClass": "metric"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n21",
+        "depth": 4,
+        "tag": "b"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n22",
+        "depth": 5,
+        "tag": "text",
+        "text": "< 2 min"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n23",
+        "depth": 4,
+        "tag": "span"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n24",
+        "depth": 5,
+        "tag": "text",
+        "text": "Design target: a seller finishes a listing they would paste, from VIN or year/make/model to copy and price band."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n25",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n26",
+        "depth": 3,
+        "tag": "div",
+        "cssClass": "metric"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n27",
+        "depth": 4,
+        "tag": "b"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n28",
+        "depth": 5,
+        "tag": "text",
+        "text": "0 timed"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n29",
+        "depth": 4,
+        "tag": "span"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n30",
+        "depth": 5,
+        "tag": "text",
+        "text": "Production listings actually timed. The generation path is still mocked. The target is not a result."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n31",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n32",
+        "depth": 3,
+        "tag": "div",
+        "cssClass": "metric"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n33",
+        "depth": 4,
+        "tag": "b"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n34",
+        "depth": 5,
+        "tag": "text",
+        "text": "3 bands"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n35",
+        "depth": 4,
+        "tag": "span"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n36",
+        "depth": 5,
+        "tag": "text",
+        "text": "Price stored as low, fair, and high, plus one suggested price. A single “AI price” is not a decision."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n37",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n38",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n39",
+        "depth": 2,
+        "tag": "p",
+        "cssClass": "caption"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n40",
+        "depth": 3,
+        "tag": "text",
+        "text": "The two-minute figure is a design target from the project brief. The zero is the honest measurement status as of this note."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n41",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n42",
+        "depth": 2,
+        "tag": "div",
+        "cssClass": "layout"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n43",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n44",
+        "depth": 3,
+        "tag": "article",
+        "cssClass": "prose"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n45",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n46",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n47",
+        "depth": 5,
+        "tag": "text",
+        "text": "The decision"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n48",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n49",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n50",
+        "depth": 5,
+        "tag": "text",
+        "text": "People parting out cars already know the part in their hands. What they retype, badly, is compatibility: year, engine, transmission, drivetrain, and the caveats a buyer will message about anyway. The job was to shorten that typing without letting a language model become the source of vehicle truth."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n51",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n52",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n53",
+        "depth": 5,
+        "tag": "text",
+        "text": "So the generator is downstream of a decode step. A 17-character VIN goes to a decoder. If that call is slow, empty, or wrong, the seller types year, make, model, and trim by hand. The model receives a structured record and writes title, description, compatibility notes, disclaimers, and the questions buyers always ask. It does not get to free-associate a chassis code."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n54",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n55",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n56",
+        "depth": 5,
+        "tag": "text",
+        "text": "Options"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n57",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n58",
+        "depth": 4,
+        "tag": "table"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n59",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n60",
+        "depth": 5,
+        "tag": "thead"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n61",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n62",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n63",
+        "depth": 7,
+        "tag": "th"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n64",
+        "depth": 8,
+        "tag": "text",
+        "text": "Choice"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n65",
+        "depth": 7,
+        "tag": "th"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n66",
+        "depth": 8,
+        "tag": "text",
+        "text": "Taken"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n67",
+        "depth": 7,
+        "tag": "th"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n68",
+        "depth": 8,
+        "tag": "text",
+        "text": "Rejected, and why"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n69",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n70",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n71",
+        "depth": 5,
+        "tag": "tbody"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n72",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n73",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n74",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n75",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n76",
+        "depth": 8,
+        "tag": "text",
+        "text": "Where the API lives"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n77",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n78",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n79",
+        "depth": 8,
+        "tag": "text",
+        "text": "Next.js route handlers on the same deploy as the UI."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n80",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n81",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n82",
+        "depth": 8,
+        "tag": "text",
+        "text": "A separate service. Right later, if inventory, auth, and a worker queue show up. Wrong for an MVP whose volume is one seller at a time. The cost is cold start on the first call of a session."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n83",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n84",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n85",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n86",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n87",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n88",
+        "depth": 8,
+        "tag": "text",
+        "text": "VIN data"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n89",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n90",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n91",
+        "depth": 8,
+        "tag": "text",
+        "text": "A public decoder first (NHTSA or equivalent), with manual year/make/model as a bypass."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n92",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n93",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n94",
+        "depth": 8,
+        "tag": "text",
+        "text": "A commercial decoder on day one. Better coverage, a bill, and a vendor before I know which fields sellers correct. Latency of a free API is uneven. The bypass exists so a slow decode does not trap the two-minute target."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n95",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n96",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n97",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n98",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n99",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n100",
+        "depth": 8,
+        "tag": "text",
+        "text": "The model’s job"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n101",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n102",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n103",
+        "depth": 8,
+        "tag": "text",
+        "text": "Prose over fields that were already validated."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n104",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n105",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n106",
+        "depth": 8,
+        "tag": "text",
+        "text": "A single prompt: “write a Marketplace listing for this part.” Cheaper to demo. It will state compatibility the decode never returned. That is a trust bug, not a copy bug."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n107",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n108",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n109",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n110",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n111",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n112",
+        "depth": 8,
+        "tag": "text",
+        "text": "Price"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n113",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n114",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n115",
+        "depth": 8,
+        "tag": "text",
+        "text": "A heuristic band in phase one. Low, fair, high, suggested."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n116",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n117",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n118",
+        "depth": 8,
+        "tag": "text",
+        "text": "A market-data API immediately. Recurring cost and a license question, before I know if sellers trust the band or ignore it."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n119",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n120",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n121",
+        "depth": 6,
+        "tag": "tr"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n122",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n123",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n124",
+        "depth": 8,
+        "tag": "text",
+        "text": "Accounts"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n125",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n126",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n127",
+        "depth": 8,
+        "tag": "text",
+        "text": "Optional. The happy path is copy, then paste into Marketplace."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n128",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n129",
+        "depth": 7,
+        "tag": "td"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n130",
+        "depth": 8,
+        "tag": "text",
+        "text": "Sign-up before the first listing. Friction in front of an unmeasured target. The users table can exist without being required."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n131",
+        "depth": 7,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n132",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n133",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n134",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n135",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n136",
+        "depth": 5,
+        "tag": "text",
+        "text": "Architecture"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n137",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n138",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n139",
+        "depth": 5,
+        "tag": "text",
+        "text": "One Next.js app. The browser collects VIN or manual vehicle fields, part category, condition, mileage, whether the part is OEM, and an optional part number. A route handler validates that payload, calls the decoder when a VIN is present, calls the model with the structured result, and returns title, description, notes, disclaimers, a question list, and the price band. Postgres is the system of record once a seller saves. Until then the handler can answer without a write. Saving is what creates the row and starts the edit log."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n140",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n141",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n142",
+        "depth": 5,
+        "tag": "text",
+        "text": "I kept state on the server record, not in a large client store. The listing is the state. Zustand or context would only cache a form. Validation sits in one schema so the form, the route, and the database agree on condition values and a 17-character VIN. Two schemas is how “refurbished” becomes a free-text surprise."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n143",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n144",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n145",
+        "depth": 5,
+        "tag": "text",
+        "text": "Cost concentrates in two places: the model call, and any future market-data call. Decoder calls on a public API are the cheap hop and the flaky hop. A seller who generates five drafts for one alternator should not pay five full-context writes if only the condition changed. That is a later cache, keyed by the structured input, not by the prose. I did not build that cache. I am naming it so the first production bill has a place to go."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n146",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n147",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n148",
+        "depth": 5,
+        "tag": "text",
+        "text": "Latency budget, if I were instrumenting it today: decode, generate, render. The two-minute target includes the human: reading, fixing a wrong trim, copying out. Model time is a slice. Human repair time is the rest, which is why the edit log exists. If people rewrite every sentence, the generator failed even when the API was fast."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n149",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n150",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n151",
+        "depth": 5,
+        "tag": "text",
+        "text": "Data model"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n152",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n153",
+        "depth": 4,
+        "tag": "pre",
+        "cssClass": "model"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n154",
+        "depth": 5,
+        "tag": "code"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n155",
+        "depth": 6,
+        "tag": "text",
+        "text": "listings\n  id, user_id?\n  vin, year, make, model, trim\n  engine_type, transmission, drivetrain, body_style\n  part_category, part_name, condition, mileage\n  is_oem, part_number\n  generated_title, generated_description\n  compatibility_notes, buyer_disclaimers\n  common_questions   jsonb\n  price_low, price_fair, price_high, suggested_price\n  is_saved, created_at, updated_at\n\nlisting_edits\n  listing_id, field_name, old_value, new_value, edited_at\n\nphoto_checklist_items\n  listing_id, item_type, is_completed\n  item_type in vin | overview | part_number | defects"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n156",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n157",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n158",
+        "depth": 5,
+        "tag": "text",
+        "text": "Vehicle columns are queryable on purpose. Stuffing the decode into one JSON blob makes “show me every 2014 transmission” a full scan and makes a bad decode invisible. JSON is reserved for the question list, which is shaped like content, not like a filter."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n159",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n160",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n161",
+        "depth": 5,
+        "tag": "code"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n162",
+        "depth": 6,
+        "tag": "text",
+        "text": "listing_edits"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n163",
+        "depth": 5,
+        "tag": "text",
+        "text": " is the part I care about most. Generated text will be wrong. The difference between the draft and what the seller pasted is the only evaluation set that matches the product. It is also the audit trail when a listing overclaims. Photos stay a checklist, not an upload pipeline, because Marketplace already hosts the pictures. I need the seller to remember the VIN plate and the defect. I do not need to store the JPEG to do that."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n164",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n165",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n166",
+        "depth": 5,
+        "tag": "text",
+        "text": "What is built"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n167",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n168",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n169",
+        "depth": 5,
+        "tag": "text",
+        "text": "The brief and the technical specification are the decision record: January 2025, MVP still in planning when they were written. The app that exists has the landing page, the feature explanation, the “how it works” path, responsive layout, and API routes that return mocks. Postgres, the live decoder, and the live model call are specified and not the running path. I am not going to dress a mock as a field trial."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n170",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n171",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n172",
+        "depth": 5,
+        "tag": "text",
+        "text": "In retrospect"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n173",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n174",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n175",
+        "depth": 5,
+        "tag": "text",
+        "text": "I wrote a full schema before I had timed a single real listing. That made the trade-offs visible, and it also let me hide inside the document. The next time I would instrument the clock on day one, even against a mock, so the UI shows “decode, draft, human edit” as three durations. I would ship the VIN bypass and one real decoder before any landing-page polish. The trust boundary is the decode. A beautiful marketing page does not sit on that boundary."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n176",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n177",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n178",
+        "depth": 5,
+        "tag": "text",
+        "text": "I would also cap generation explicitly: one paid draft per saved input hash, then edits are local. And I would drop the optional users table until a seller asks to see yesterday’s listings. Unused identity is a security surface and a migration, purchased early."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n179",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n180",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n181",
+        "depth": 5,
+        "tag": "text",
+        "text": "The argument that generalizes is in "
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n182",
+        "depth": 5,
+        "tag": "a",
+        "href": "/notes/cost-of-a-successful-task.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n183",
+        "depth": 6,
+        "tag": "text",
+        "text": "cost per successful task"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n184",
+        "depth": 5,
+        "tag": "text",
+        "text": ". A token invoice will not tell me whether a seller pasted the listing."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n185",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n186",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n187",
+        "depth": 5,
+        "tag": "text",
+        "text": "If you were about to ask"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n188",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n189",
+        "depth": 4,
+        "tag": "div",
+        "cssClass": "questions"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n190",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n191",
+        "depth": 5,
+        "tag": "details",
+        "expanded": true
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n192",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n193",
+        "depth": 6,
+        "tag": "summary"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n194",
+        "depth": 7,
+        "tag": "text",
+        "text": "Why involve a model at all?"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n195",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n196",
+        "depth": 6,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n197",
+        "depth": 7,
+        "tag": "text",
+        "text": "The repetitive part is prose: a clear title, a description that states condition without theater, and the five questions buyers send. Templates get most of the way. The model is there to vary the sentence once the fields are fixed, not to discover the fields. If a template test beats the model on time-to-paste, I should delete the model call. That test has not been run."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n198",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n199",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n200",
+        "depth": 5,
+        "tag": "details"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n201",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n202",
+        "depth": 6,
+        "tag": "summary"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n203",
+        "depth": 7,
+        "tag": "text",
+        "text": "What happens when the VIN decoder is wrong?"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n204",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n205",
+        "depth": 6,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n206",
+        "depth": 7,
+        "tag": "text",
+        "text": "The seller can see the decoded fields and overwrite them. The overwrite lands in "
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n207",
+        "depth": 7,
+        "tag": "code"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n208",
+        "depth": 8,
+        "tag": "text",
+        "text": "listing_edits"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n209",
+        "depth": 7,
+        "tag": "text",
+        "text": ". The generated copy is regenerated from the corrected record, or it is stale and must be marked stale. I specified regeneration from the corrected record. A stale paragraph next to a corrected engine code is the failure mode I want the UI to make obvious."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n210",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n211",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n212",
+        "depth": 5,
+        "tag": "details"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n213",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n214",
+        "depth": 6,
+        "tag": "summary"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n215",
+        "depth": 7,
+        "tag": "text",
+        "text": "Is the two-minute number real?"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n216",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n217",
+        "depth": 6,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n218",
+        "depth": 7,
+        "tag": "text",
+        "text": "It is a target. It becomes real when a seller who has not seen the tool goes from a VIN and a part on the bench to text they are willing to post, and a clock records it. Until then the site says “design target” and “zero timed.”"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n219",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n220",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n221",
+        "depth": 5,
+        "tag": "details"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n222",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n223",
+        "depth": 6,
+        "tag": "summary"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n224",
+        "depth": 7,
+        "tag": "text",
+        "text": "Where is the security work in a listing tool?"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n225",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n226",
+        "depth": 6,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n227",
+        "depth": 7,
+        "tag": "text",
+        "text": "VIN and part numbers are identifiers. Saved listings are other people’s inventory. The route that writes them needs validation, an owner, and no model tool that can fetch arbitrary URLs “to check the price.” Phase-one pricing stays a heuristic so the model never needs a browsing tool. That is a control decision, discussed further in "
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n228",
+        "depth": 7,
+        "tag": "a",
+        "href": "/notes/agents-are-a-control-problem.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n229",
+        "depth": 8,
+        "tag": "text",
+        "text": "agents are a control problem"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n230",
+        "depth": 7,
+        "tag": "text",
+        "text": "."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n231",
+        "depth": 6,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n232",
+        "depth": 5,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n233",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n234",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n235",
+        "depth": 3,
+        "tag": "aside",
+        "cssClass": "sidecard"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n236",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n237",
+        "depth": 4,
+        "tag": "h2"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n238",
+        "depth": 5,
+        "tag": "text",
+        "text": "Status"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n239",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n240",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n241",
+        "depth": 5,
+        "tag": "text",
+        "text": "Specified as a system. Storefront and mock routes are what run. Treat every latency or conversion number you might expect here as not yet collected."
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n242",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n243",
+        "depth": 4,
+        "tag": "p"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n244",
+        "depth": 5,
+        "tag": "a",
+        "href": "/work/security-sip.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n245",
+        "depth": 6,
+        "tag": "text",
+        "text": "← Security SIP"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n246",
+        "depth": 5,
+        "tag": "br"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n247",
+        "depth": 5,
+        "tag": "a",
+        "href": "/work/production-systems.html"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n248",
+        "depth": 6,
+        "tag": "text",
+        "text": "Production systems →"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n249",
+        "depth": 4,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n250",
+        "depth": 3,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n251",
+        "depth": 2,
+        "tag": "text",
+        "text": "\n"
+      },
+      {
+        "_type": "legacyNode",
+        "_key": "n252",
+        "depth": 1,
+        "tag": "text",
+        "text": "\n"
+      }
+    ]
+  }
+]

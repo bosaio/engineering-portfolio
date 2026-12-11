@@ -1,0 +1,3217 @@
+[
+  {
+    "_id": "article-agents-are-a-control-problem",
+    "_type": "article",
+    "title": "Agents are a control problem",
+    "slug": {
+      "_type": "slug",
+      "current": "agents-are-a-control-problem"
+    },
+    "summary": "If you cannot say what the loop is allowed to touch, and when it must stop, you do not have an agent. You have a prompt with a credit card.",
+    "homeSummary": "The model is no longer the scarce part. Authority, stop conditions, and the cost of a loop that will not quit are.",
+    "homeLabel": "AI",
+    "dateLabel": "12 Nov 2026",
+    "homeDateLabel": "Nov 2026",
+    "publishedAt": "2026-11-12",
+    "modifiedAt": "2026-12-04",
+    "categories": [
+      "ai",
+      "security"
+    ],
+    "lede": "The model got good enough that the failure moved. It now sits in what the loop is allowed to call, how much it may spend, and who notices when it will not stop.",
+    "seoDescription": "An independent take: agent products fail on authority, stop conditions, and spend, not on whether the model can talk. What to require before adding a tool loop.",
+    "legacyLayout": [
+      {
+        "tag": "main",
+        "depth": 0,
+        "anchor": "main",
+        "_type": "legacyNode",
+        "_key": "n0"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 1,
+        "_type": "legacyNode",
+        "_key": "n1"
+      },
+      {
+        "tag": "div",
+        "depth": 1,
+        "cssClass": "wrap",
+        "_type": "legacyNode",
+        "_key": "n2"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 2,
+        "_type": "legacyNode",
+        "_key": "n3"
+      },
+      {
+        "tag": "header",
+        "depth": 2,
+        "cssClass": "page-hero",
+        "_type": "legacyNode",
+        "_key": "n4"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n5"
+      },
+      {
+        "tag": "p",
+        "depth": 3,
+        "cssClass": "crumb",
+        "_type": "legacyNode",
+        "_key": "n6"
+      },
+      {
+        "tag": "a",
+        "depth": 4,
+        "href": "/notes.html",
+        "_type": "legacyNode",
+        "_key": "n7"
+      },
+      {
+        "tag": "text",
+        "text": "Notes",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n8"
+      },
+      {
+        "tag": "text",
+        "text": " · 12 Nov 2026",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n9"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n10"
+      },
+      {
+        "tag": "h1",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n11"
+      },
+      {
+        "tag": "text",
+        "text": "Agents are a control problem",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n12"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n13"
+      },
+      {
+        "tag": "p",
+        "depth": 3,
+        "cssClass": "lede",
+        "_type": "legacyNode",
+        "_key": "n14"
+      },
+      {
+        "tag": "text",
+        "text": "The model got good enough that the failure moved. It now sits in what the loop is allowed to call, how much it may spend, and who notices when it will not stop.",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n15"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n16"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 2,
+        "_type": "legacyNode",
+        "_key": "n17"
+      },
+      {
+        "tag": "div",
+        "depth": 2,
+        "cssClass": "layout",
+        "_type": "legacyNode",
+        "_key": "n18"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n19"
+      },
+      {
+        "tag": "article",
+        "depth": 3,
+        "cssClass": "prose",
+        "_type": "legacyNode",
+        "_key": "n20"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n21"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n22"
+      },
+      {
+        "tag": "text",
+        "text": "I keep hearing “agent” used as a mood. A chat box that can touch tools. A demo that books a flight, opens a pull request, or reads a customer’s email and sounds pleased with itself. The mood is not an architecture. An architecture has a list.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n23"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n24"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n25"
+      },
+      {
+        "tag": "text",
+        "text": "The list is short. Which tools exist. What arguments they accept. What they are forbidden to do even if the model asks in a polite paragraph. What state is hard to undo: a sent email, a merged change, a payment, a deleted row, a secret written to a log. What the budget is, in tokens and in tool calls and in minutes. What sentence ends the loop. Who is notified when that sentence never arrives.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n26"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n27"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n28"
+      },
+      {
+        "tag": "text",
+        "text": "If the design doc cannot answer those, the team does not have an agent. It has a prompt with a credit card and a broader blast radius than the feature it replaced. I have built the non-agent version of this on purpose. In the ",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n29"
+      },
+      {
+        "tag": "a",
+        "depth": 5,
+        "href": "/work/suplg.html",
+        "_type": "legacyNode",
+        "_key": "n30"
+      },
+      {
+        "tag": "text",
+        "text": "used-parts listing tool",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n31"
+      },
+      {
+        "tag": "text",
+        "text": ", the model is allowed to write prose from fields a decoder or a human already set. It is not allowed to browse the web for a price, invent an engine code, or keep retrying until the paragraph “feels” done. That is a boring boundary. Boring is the point. The product fails in a way a seller can see: a wrong trim, sitting in a field, waiting for an edit.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n32"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n33"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n34"
+      },
+      {
+        "tag": "text",
+        "text": "The trend I do not buy",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n35"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n36"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n37"
+      },
+      {
+        "tag": "text",
+        "text": "The trend says autonomy is the feature, and a human in the loop is training wheels you remove after the pilot. I think that gets the scarce resource backwards. Judgment about irreversible actions is still scarce. Generating a plausible next step is not. Taking the human off the irreversible step does not make the system mature. It makes the incident report shorter, because nobody remembers approving the action. They approved a vibe six weeks earlier.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n38"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n39"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n40"
+      },
+      {
+        "tag": "text",
+        "text": "There is a matching security version of the same pitch. “Let it investigate.” Investigation tools are how analysts move. They are also how an automated loop exfiltrates, locks accounts, or pages a customer at 2 a.m. because a regex matched. A cybersecurity analyst who hands an agent the SIEM, the ticketing system, and the mail gateway has not automated analysis. They have automated authority. I want the opposite order: the agent drafts, the analyst sends. The draft can be wrong at machine speed. The send should still be a human verb until the reversal story is dull.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n41"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n42"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n43"
+      },
+      {
+        "tag": "text",
+        "text": "What I require before I add a tool loop",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n44"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n45"
+      },
+      {
+        "tag": "ul",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n46"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n47"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n48"
+      },
+      {
+        "tag": "text",
+        "text": "The task is repetitive enough that a person is currently doing the same clicks. If it happens twice a month, a script or a form is enough.",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n49"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n50"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n51"
+      },
+      {
+        "tag": "text",
+        "text": "The blast radius of a wrong call is reversible, or the call stops in front of a person. Reversible means you can name the undo, not that you feel confident.",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n52"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n53"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n54"
+      },
+      {
+        "tag": "text",
+        "text": "The stop condition fits in one sentence a reviewer can test. “Until the listing validates” is a stop. “Until the task is complete” is a loop.",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n55"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n56"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n57"
+      },
+      {
+        "tag": "text",
+        "text": "There is a budget that fails closed. When the budget trips, the system halts and records the last tool call. It does not ask the model whether it should continue.",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n58"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n59"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n60"
+      },
+      {
+        "tag": "text",
+        "text": "Tool schemas reject extra arguments. Free-text tools that take a URL, a shell string, or a SQL fragment are not tools. They are a second user.",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n61"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n62"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n63"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n64"
+      },
+      {
+        "tag": "text",
+        "text": "Web application work prepared me for this more than model work did. At Orion, a scatter of lambdas was already an authority problem: each function decided, quietly, what a support action meant. Pulling that into ",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n65"
+      },
+      {
+        "tag": "a",
+        "depth": 5,
+        "href": "/work/production-systems.html",
+        "_type": "legacyNode",
+        "_key": "n66"
+      },
+      {
+        "tag": "text",
+        "text": "one internal API",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n67"
+      },
+      {
+        "tag": "text",
+        "text": " was a control decision dressed up as a migration. Agents replay that story with a less predictable client. You still want one contract. You want it narrower than the model’s imagination.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n68"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n69"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n70"
+      },
+      {
+        "tag": "text",
+        "text": "Latency and cost, said plainly",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n71"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n72"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n73"
+      },
+      {
+        "tag": "text",
+        "text": "An agent feels slow for structural reasons. Every extra tool call is a round trip plus a model turn. A three-step task that a form would finish in one submit becomes six model waits, and the user cannot tell progress from thrash. Teams then buy a faster model. Sometimes they needed fewer steps. I would rather publish “tool calls per accepted result” than another leaderboard screenshot. The companion note is ",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n74"
+      },
+      {
+        "tag": "a",
+        "depth": 5,
+        "href": "/notes/cost-of-a-successful-task.html",
+        "_type": "legacyNode",
+        "_key": "n75"
+      },
+      {
+        "tag": "text",
+        "text": "cost per successful task",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n76"
+      },
+      {
+        "tag": "text",
+        "text": ". An agent that retries is a billing strategy that happens to look like intelligence.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n77"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n78"
+      },
+      {
+        "tag": "blockquote",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n79"
+      },
+      {
+        "tag": "text",
+        "text": "Autonomy is not a quality score. It is a permissions change.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n80"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n81"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n82"
+      },
+      {
+        "tag": "text",
+        "text": "What I would change in the industry pitch",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n83"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n84"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n85"
+      },
+      {
+        "tag": "text",
+        "text": "Stop demoing the happy path where the model picks the right tool on the first try. Demo the refusal. Show the budget halt. Show the argument the schema rejected. Show the human gate on the one action you cannot undo. If those screens are embarrassing, the product is not ready, and the essay about “the era of agents” can wait.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n86"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n87"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n88"
+      },
+      {
+        "tag": "text",
+        "text": "I am an enthusiast for the capability. I am not an enthusiast for unmarked authority. The web developer in me still wants a screen where a person finishes a job. The analyst in me wants that screen to be the control, not the souvenir.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n89"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n90"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n91"
+      },
+      {
+        "tag": "text",
+        "text": "If you were about to ask",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n92"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n93"
+      },
+      {
+        "tag": "div",
+        "depth": 4,
+        "cssClass": "questions",
+        "_type": "legacyNode",
+        "_key": "n94"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n95"
+      },
+      {
+        "tag": "details",
+        "depth": 5,
+        "expanded": true,
+        "_type": "legacyNode",
+        "_key": "n96"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n97"
+      },
+      {
+        "tag": "summary",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n98"
+      },
+      {
+        "tag": "text",
+        "text": "Are you against agents?",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n99"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n100"
+      },
+      {
+        "tag": "p",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n101"
+      },
+      {
+        "tag": "text",
+        "text": "I am against unnamed ones. A bounded tool loop with a budget and a stop condition is ordinary software. I will build that. I will not call a chat log an operating plan.",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n102"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n103"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n104"
+      },
+      {
+        "tag": "details",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n105"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n106"
+      },
+      {
+        "tag": "summary",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n107"
+      },
+      {
+        "tag": "text",
+        "text": "Where should the human sit?",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n108"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n109"
+      },
+      {
+        "tag": "p",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n110"
+      },
+      {
+        "tag": "text",
+        "text": "On state that is hard to undo, and on any action that spends someone else’s money or reputation. Drafting, sorting, and extracting fields can run. Sending, paying, deleting, merging, and rotating credentials wait.",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n111"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n112"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n113"
+      },
+      {
+        "tag": "details",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n114"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n115"
+      },
+      {
+        "tag": "summary",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n116"
+      },
+      {
+        "tag": "text",
+        "text": "Does this apply to a single API call with no tools?",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n117"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n118"
+      },
+      {
+        "tag": "p",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n119"
+      },
+      {
+        "tag": "text",
+        "text": "That is not an agent. It is a function with a strange runtime. Hold it to the same evaluation as any other function: schema in, schema out, timeout, price, and a test for the failure you have actually seen. Do not import agent vocabulary to make the function sound larger.",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n120"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n121"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n122"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n123"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n124"
+      },
+      {
+        "tag": "aside",
+        "depth": 3,
+        "cssClass": "sidecard",
+        "_type": "legacyNode",
+        "_key": "n125"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n126"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n127"
+      },
+      {
+        "tag": "text",
+        "text": "Related",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n128"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n129"
+      },
+      {
+        "tag": "ul",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n130"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n131"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n132"
+      },
+      {
+        "tag": "a",
+        "depth": 6,
+        "href": "/work/suplg.html",
+        "_type": "legacyNode",
+        "_key": "n133"
+      },
+      {
+        "tag": "text",
+        "text": "Listing generator",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n134"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n135"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n136"
+      },
+      {
+        "tag": "a",
+        "depth": 6,
+        "href": "/notes/cost-of-a-successful-task.html",
+        "_type": "legacyNode",
+        "_key": "n137"
+      },
+      {
+        "tag": "text",
+        "text": "Cost per successful task",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n138"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n139"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n140"
+      },
+      {
+        "tag": "a",
+        "depth": 6,
+        "href": "/work/production-systems.html",
+        "_type": "legacyNode",
+        "_key": "n141"
+      },
+      {
+        "tag": "text",
+        "text": "Internal API",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n142"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n143"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n144"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n145"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 2,
+        "_type": "legacyNode",
+        "_key": "n146"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 1,
+        "_type": "legacyNode",
+        "_key": "n147"
+      }
+    ]
+  },
+  {
+    "_id": "article-cost-of-a-successful-task",
+    "_type": "article",
+    "title": "Cost per successful task",
+    "slug": {
+      "_type": "slug",
+      "current": "cost-of-a-successful-task"
+    },
+    "summary": "A cheap model that fails and retries is a slow, expensive model. Price the accepted result, including human repair.",
+    "homeSummary": "Token price and model latency are the wrong invoices. The number that survives a budget meeting is the cost of a finished, accepted result.",
+    "homeLabel": "Measurement",
+    "dateLabel": "2 Oct 2026",
+    "homeDateLabel": "Oct 2026",
+    "publishedAt": "2026-10-02",
+    "modifiedAt": "2026-12-04",
+    "categories": [
+      "ai",
+      "practice"
+    ],
+    "lede": "A cheap model that fails and gets called again is an expensive model. The invoice that matters is the accepted result, not the token.",
+    "seoDescription": "Token price and model latency are the wrong invoices. Measure the cost and the time of an accepted result, including human repair and retries.",
+    "legacyLayout": [
+      {
+        "tag": "main",
+        "depth": 0,
+        "anchor": "main",
+        "_type": "legacyNode",
+        "_key": "n0"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 1,
+        "_type": "legacyNode",
+        "_key": "n1"
+      },
+      {
+        "tag": "div",
+        "depth": 1,
+        "cssClass": "wrap",
+        "_type": "legacyNode",
+        "_key": "n2"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 2,
+        "_type": "legacyNode",
+        "_key": "n3"
+      },
+      {
+        "tag": "header",
+        "depth": 2,
+        "cssClass": "page-hero",
+        "_type": "legacyNode",
+        "_key": "n4"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n5"
+      },
+      {
+        "tag": "p",
+        "depth": 3,
+        "cssClass": "crumb",
+        "_type": "legacyNode",
+        "_key": "n6"
+      },
+      {
+        "tag": "a",
+        "depth": 4,
+        "href": "/notes.html",
+        "_type": "legacyNode",
+        "_key": "n7"
+      },
+      {
+        "tag": "text",
+        "text": "Notes",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n8"
+      },
+      {
+        "tag": "text",
+        "text": " · 2 Oct 2026",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n9"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n10"
+      },
+      {
+        "tag": "h1",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n11"
+      },
+      {
+        "tag": "text",
+        "text": "Cost per successful task",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n12"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n13"
+      },
+      {
+        "tag": "p",
+        "depth": 3,
+        "cssClass": "lede",
+        "_type": "legacyNode",
+        "_key": "n14"
+      },
+      {
+        "tag": "text",
+        "text": "A cheap model that fails and gets called again is an expensive model. The invoice that matters is the accepted result, not the token.",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n15"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n16"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 2,
+        "_type": "legacyNode",
+        "_key": "n17"
+      },
+      {
+        "tag": "div",
+        "depth": 2,
+        "cssClass": "layout",
+        "_type": "legacyNode",
+        "_key": "n18"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n19"
+      },
+      {
+        "tag": "article",
+        "depth": 3,
+        "cssClass": "prose",
+        "_type": "legacyNode",
+        "_key": "n20"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n21"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n22"
+      },
+      {
+        "tag": "text",
+        "text": "Teams I talk to can tell me the price per million tokens and the median latency of the model endpoint. They often cannot tell me what fraction of generations a person kept, how many times the same input was sent, or how long the whole job took once the human started fixing it. Those three numbers are the system. The endpoint metric is a part.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n23"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n24"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n25"
+      },
+      {
+        "tag": "text",
+        "text": "I use a plain definition. A successful task is one a specified person accepts without starting over. For the listing generator, that person is a seller who pastes the text. For a security review, it is a finding a human confirms and a change that lands. For a support tool, it is the case closed with the right account, not the moment the API returned 200. Cost per successful task is everything you spent to get there, divided by how many of those acceptances you got.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n26"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n27"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n28"
+      },
+      {
+        "tag": "text",
+        "text": "What goes in the numerator",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n29"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n30"
+      },
+      {
+        "tag": "ul",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n31"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n32"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n33"
+      },
+      {
+        "tag": "text",
+        "text": "Model calls, including the retries and the abandoned drafts. The draft nobody pasted still cost money.",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n34"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n35"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n36"
+      },
+      {
+        "tag": "text",
+        "text": "The other paid hops: a commercial VIN decode, a market-data lookup, a log vendor, an eval run.",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n37"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n38"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n39"
+      },
+      {
+        "tag": "text",
+        "text": "Human minutes, if you are honest enough to price them. A two-minute target that hides eight minutes of repair is a slower process than the template it replaced.",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n40"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n41"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n42"
+      },
+      {
+        "tag": "text",
+        "text": "Failure load. A support engineer re-running a job at 11 p.m. is part of the unit cost even if finance files it under salary.",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n43"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n44"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n45"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n46"
+      },
+      {
+        "tag": "text",
+        "text": "What I leave out, on purpose, is the cost of the demo. A hero generation you ran for a slide is not the steady state. Mixing it in makes the average look either magical or doomed, depending on which day you exported.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n47"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n48"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n49"
+      },
+      {
+        "tag": "text",
+        "text": "Latency is a stack, not a model card",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n50"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n51"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n52"
+      },
+      {
+        "tag": "text",
+        "text": "People quote time-to-first-token because it is easy to measure and it flatters a streaming UI. Users experience time-to-accepted-result. On a listing flow that is decode, plus generation, plus reading, plus the correction when the trim is wrong, plus a second generation if you were careless enough to require one. Streaming the wrong paragraph quickly is not a latency win. It is a faster way to spend the seller’s attention.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n53"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n54"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n55"
+      },
+      {
+        "tag": "text",
+        "text": "Cold starts belong in the same stack. A serverless route that is cheap at rest and slow on the first call of the morning will miss a “feels instant” promise even when the model is fast. I accepted that trade-off for an MVP route handler because the volume is one seller. I would not accept it for a support tool in the middle of a shift. The Orion migration off scattered lambdas was partly this argument: uneven starts and invisible hops, versus one service whose tail you can own. I still will not invent the millisecond delta. The shape of the cost was the lesson.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n56"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n57"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n58"
+      },
+      {
+        "tag": "text",
+        "text": "A stricter schema often beats a cheaper model",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n59"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n60"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n61"
+      },
+      {
+        "tag": "text",
+        "text": "The fashionable move is to drop a generation onto a smaller model and call the savings a strategy. If the smaller model misses a required field, you add a retry, then a repair prompt, then a human. I have more faith in a schema that refuses to call the model until the vehicle record is complete. The call you do not make is the cheapest call. It is also the one that does not hallucinate a drivetrain.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n62"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n63"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n64"
+      },
+      {
+        "tag": "text",
+        "text": "This is why the ",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n65"
+      },
+      {
+        "tag": "a",
+        "depth": 5,
+        "href": "/work/suplg.html",
+        "_type": "legacyNode",
+        "_key": "n66"
+      },
+      {
+        "tag": "text",
+        "text": "listing data model",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n67"
+      },
+      {
+        "tag": "text",
+        "text": " stores engine, transmission, and drivetrain as columns, and why the questions list is the only JSON blob. The columns are the constraint. The model writes around them. If I ever publish a cost number for that product, it will be dollars and minutes per pasted listing, next to the fraction of drafts that were edited field-by-field. Token spend without that fraction is a vanity metric. I do not have the fraction yet. The routes are mocked. Saying so is cheaper than fabricating a chart.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n68"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n69"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n70"
+      },
+      {
+        "tag": "text",
+        "text": "Security has the same unit",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n71"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n72"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n73"
+      },
+      {
+        "tag": "text",
+        "text": "A scanner that emits a thousand findings has not done a thousand tasks. The task is a finding someone can act on, or a clean bill a reviewer trusts. Noise has a cost: analyst time, ignored alerts, and the day a real secret rides past a team that learned to skim. When I cleared hardcoded identifiers out of the ",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n74"
+      },
+      {
+        "tag": "a",
+        "depth": 5,
+        "href": "/work/security-sip.html",
+        "_type": "legacyNode",
+        "_key": "n75"
+      },
+      {
+        "tag": "text",
+        "text": "Security SIP",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n76"
+      },
+      {
+        "tag": "text",
+        "text": " tree, the successful task was specific. The files that were about to become public no longer contained live credentials. One session. A before and an after I could search for. I trust that kind of unit more than a coverage percentage I did not define.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n77"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n78"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n79"
+      },
+      {
+        "tag": "text",
+        "text": "Earlier in my career the units were just as plain, and they were measured. A test database that could take 50% more load. Training notes that cut onboarding time by about 45%, and in one research handoff by about half. Data collection that doubled after the protocol changed. None of those were model problems. They cured me of abstract efficiency. Efficiency is a denominator you can point at.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n80"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n81"
+      },
+      {
+        "tag": "blockquote",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n82"
+      },
+      {
+        "tag": "text",
+        "text": "If you cannot name the accepted result, you cannot say the system is cheap.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n83"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n84"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n85"
+      },
+      {
+        "tag": "text",
+        "text": "What I would put on a dashboard",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n86"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n87"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n88"
+      },
+      {
+        "tag": "text",
+        "text": "Four numbers, for a week, for one workflow. Attempts. Acceptances. Median minutes from start to acceptance. Spend, all in, divided by acceptances. If acceptances are zero, the dashboard should say zero and stop. A cost-per-token tile beside a zero is how a project looks healthy while nobody finishes the job.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n89"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n90"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n91"
+      },
+      {
+        "tag": "text",
+        "text": "I would review the edited cases, not the average. The ",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n92"
+      },
+      {
+        "tag": "code",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n93"
+      },
+      {
+        "tag": "text",
+        "text": "listing_edits",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n94"
+      },
+      {
+        "tag": "text",
+        "text": " table is that review waiting to exist: old value, new value, field name. The rows where a human rewrote the compatibility line are the model’s real grade. Average latency will not show them.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n95"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n96"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n97"
+      },
+      {
+        "tag": "text",
+        "text": "If you were about to ask",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n98"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n99"
+      },
+      {
+        "tag": "div",
+        "depth": 4,
+        "cssClass": "questions",
+        "_type": "legacyNode",
+        "_key": "n100"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n101"
+      },
+      {
+        "tag": "details",
+        "depth": 5,
+        "expanded": true,
+        "_type": "legacyNode",
+        "_key": "n102"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n103"
+      },
+      {
+        "tag": "summary",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n104"
+      },
+      {
+        "tag": "text",
+        "text": "Is this just “quality over cost”?",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n105"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n106"
+      },
+      {
+        "tag": "p",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n107"
+      },
+      {
+        "tag": "text",
+        "text": "No. Quality is vague. An acceptance is a behavior: pasted, merged, closed, confirmed. You can count it. You can be wrong about the definition, which is useful, because then you fix the definition instead of the adjective.",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n108"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n109"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n110"
+      },
+      {
+        "tag": "details",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n111"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n112"
+      },
+      {
+        "tag": "summary",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n113"
+      },
+      {
+        "tag": "text",
+        "text": "Should human time be in the cost?",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n114"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n115"
+      },
+      {
+        "tag": "p",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n116"
+      },
+      {
+        "tag": "text",
+        "text": "Yes, when the human is part of the designed workflow. If you hide it, a slow reviewer looks like a fast model. Price it approximately if you must. Omitting it is the larger error.",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n117"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n118"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n119"
+      },
+      {
+        "tag": "details",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n120"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n121"
+      },
+      {
+        "tag": "summary",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n122"
+      },
+      {
+        "tag": "text",
+        "text": "What about tasks with no user, like a batch job?",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n123"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n124"
+      },
+      {
+        "tag": "p",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n125"
+      },
+      {
+        "tag": "text",
+        "text": "Define acceptance as the downstream check that would cause a rerun. A batch that “finishes” and gets thrown out failed. Count the rerun in the numerator. The absence of a user is not the absence of a standard.",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n126"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n127"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n128"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n129"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n130"
+      },
+      {
+        "tag": "aside",
+        "depth": 3,
+        "cssClass": "sidecard",
+        "_type": "legacyNode",
+        "_key": "n131"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n132"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n133"
+      },
+      {
+        "tag": "text",
+        "text": "Related",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n134"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n135"
+      },
+      {
+        "tag": "ul",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n136"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n137"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n138"
+      },
+      {
+        "tag": "a",
+        "depth": 6,
+        "href": "/work/suplg.html",
+        "_type": "legacyNode",
+        "_key": "n139"
+      },
+      {
+        "tag": "text",
+        "text": "What has not been timed",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n140"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n141"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n142"
+      },
+      {
+        "tag": "a",
+        "depth": 6,
+        "href": "/notes/agents-are-a-control-problem.html",
+        "_type": "legacyNode",
+        "_key": "n143"
+      },
+      {
+        "tag": "text",
+        "text": "Control, not autonomy",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n144"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n145"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n146"
+      },
+      {
+        "tag": "a",
+        "depth": 6,
+        "href": "/about.html",
+        "_type": "legacyNode",
+        "_key": "n147"
+      },
+      {
+        "tag": "text",
+        "text": "Older measured outcomes",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n148"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n149"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n150"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n151"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 2,
+        "_type": "legacyNode",
+        "_key": "n152"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 1,
+        "_type": "legacyNode",
+        "_key": "n153"
+      }
+    ]
+  },
+  {
+    "_id": "article-write-the-answer-first",
+    "_type": "article",
+    "title": "Write the answer before the architecture",
+    "slug": {
+      "_type": "slug",
+      "current": "write-the-answer-first"
+    },
+    "summary": "The questions show up anyway: what did you reject, what does it cost, what would you undo. Write them into the note or spend the meeting inventing them.",
+    "homeSummary": "People ask which framework you used when they mean whether the system is safe to run, cheap to change, and honest about what it measured.",
+    "homeLabel": "Practice",
+    "dateLabel": "18 Aug 2026",
+    "homeDateLabel": "Aug 2026",
+    "publishedAt": "2026-08-18",
+    "modifiedAt": "2026-12-04",
+    "categories": [
+      "practice",
+      "security"
+    ],
+    "lede": "The questions arrive whether or not you leave room for them. A useful note answers them in the order a skeptical reader asks.",
+    "seoDescription": "People ask which stack you used when they mean what you rejected, what it cost, and what you would undo. Write those answers into the note.",
+    "legacyLayout": [
+      {
+        "tag": "main",
+        "depth": 0,
+        "anchor": "main",
+        "_type": "legacyNode",
+        "_key": "n0"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 1,
+        "_type": "legacyNode",
+        "_key": "n1"
+      },
+      {
+        "tag": "div",
+        "depth": 1,
+        "cssClass": "wrap",
+        "_type": "legacyNode",
+        "_key": "n2"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 2,
+        "_type": "legacyNode",
+        "_key": "n3"
+      },
+      {
+        "tag": "header",
+        "depth": 2,
+        "cssClass": "page-hero",
+        "_type": "legacyNode",
+        "_key": "n4"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n5"
+      },
+      {
+        "tag": "p",
+        "depth": 3,
+        "cssClass": "crumb",
+        "_type": "legacyNode",
+        "_key": "n6"
+      },
+      {
+        "tag": "a",
+        "depth": 4,
+        "href": "/notes.html",
+        "_type": "legacyNode",
+        "_key": "n7"
+      },
+      {
+        "tag": "text",
+        "text": "Notes",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n8"
+      },
+      {
+        "tag": "text",
+        "text": " · 18 Aug 2026",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n9"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n10"
+      },
+      {
+        "tag": "h1",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n11"
+      },
+      {
+        "tag": "text",
+        "text": "Write the answer before the architecture",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n12"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n13"
+      },
+      {
+        "tag": "p",
+        "depth": 3,
+        "cssClass": "lede",
+        "_type": "legacyNode",
+        "_key": "n14"
+      },
+      {
+        "tag": "text",
+        "text": "The questions arrive whether or not you leave room for them. A useful note answers them in the order a skeptical reader asks.",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n15"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n16"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 2,
+        "_type": "legacyNode",
+        "_key": "n17"
+      },
+      {
+        "tag": "div",
+        "depth": 2,
+        "cssClass": "layout",
+        "_type": "legacyNode",
+        "_key": "n18"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n19"
+      },
+      {
+        "tag": "article",
+        "depth": 3,
+        "cssClass": "prose",
+        "_type": "legacyNode",
+        "_key": "n20"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n21"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n22"
+      },
+      {
+        "tag": "text",
+        "text": "Most project write-ups open with a logo line. Next, React, a database, a cloud. I have used those tools, and the line still tells me almost nothing. I want to know what you refused, what you thought would hurt, whether you measured the hurt, and what you would rip out if you started on a Monday with the same constraints and a worse mood.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n23"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n24"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n25"
+      },
+      {
+        "tag": "text",
+        "text": "That is the order of this site. It is also the order I want in a design review. The stack is a paragraph near the middle, after the decision that made the stack relevant. Otherwise the review becomes a tour of dependencies, and the risk hides in a sentence nobody reads.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n26"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n27"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n28"
+      },
+      {
+        "tag": "text",
+        "text": "The questions, so you can write them first",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n29"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n30"
+      },
+      {
+        "tag": "ol",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n31"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n32"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n33"
+      },
+      {
+        "tag": "text",
+        "text": "What job does a person finish, in one sentence, that they could not finish as well before?",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n34"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n35"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n36"
+      },
+      {
+        "tag": "text",
+        "text": "What did you decide, and which real alternative did you turn down?",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n37"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n38"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n39"
+      },
+      {
+        "tag": "text",
+        "text": "Where is the authority? Who or what is allowed to write, send, delete, or spend?",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n40"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n41"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n42"
+      },
+      {
+        "tag": "text",
+        "text": "What is the data shape, and which field exists so a later query or a later audit does not require a migration story?",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n43"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n44"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n45"
+      },
+      {
+        "tag": "text",
+        "text": "What did it cost, and how long did the accepted task take? If you did not measure, say you did not.",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n46"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n47"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n48"
+      },
+      {
+        "tag": "text",
+        "text": "What would you change, knowing the outcome, without pretending you knew it then?",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n49"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n50"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n51"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n52"
+      },
+      {
+        "tag": "text",
+        "text": "I stole the discipline from work that was not glamorous. QA steps. A test database that either held more load or did not. A setup guide that either contained ",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n53"
+      },
+      {
+        "tag": "code",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n54"
+      },
+      {
+        "tag": "text",
+        "text": "admin123",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n55"
+      },
+      {
+        "tag": "text",
+        "text": " or did not. Binary checks age better than narratives. When I ",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n56"
+      },
+      {
+        "tag": "a",
+        "depth": 5,
+        "href": "/work/security-sip.html",
+        "_type": "legacyNode",
+        "_key": "n57"
+      },
+      {
+        "tag": "text",
+        "text": "reviewed Security SIP",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n58"
+      },
+      {
+        "tag": "text",
+        "text": ", the question was not “is the blog modern.” It was “which strings in this tree are live credentials.” The architecture discussion was allowed to resume after that search came back empty.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n59"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n60"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n61"
+      },
+      {
+        "tag": "text",
+        "text": "Why this is a security practice",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n62"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n63"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n64"
+      },
+      {
+        "tag": "text",
+        "text": "Attackers and reviewers ask the same uncomfortable question: what did you assume would stay private? Documentation is a common answer, and people bristle, because the README does not look like an asset. It is an asset the moment it contains a project id, a sample password, or a connection string that “is only for local.” Writing the answer first means the threat model is a section, not a mood you add before launch.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n65"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n66"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n67"
+      },
+      {
+        "tag": "text",
+        "text": "On a browser product, the early answer is “what can this extension read that the page can influence?” I did not always write that sentence down. I ",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n68"
+      },
+      {
+        "tag": "a",
+        "depth": 5,
+        "href": "/work/production-systems.html",
+        "_type": "legacyNode",
+        "_key": "n69"
+      },
+      {
+        "tag": "text",
+        "text": "wish I had",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n70"
+      },
+      {
+        "tag": "text",
+        "text": ". The feature still shipped through review. The reasoning lived in people’s heads, which is a single point of failure with good benefits and no bus factor.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n71"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n72"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n73"
+      },
+      {
+        "tag": "text",
+        "text": "Why this is an AI practice",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n74"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n75"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n76"
+      },
+      {
+        "tag": "text",
+        "text": "Model work arrives with extra vocabulary and the same gaps. A team will describe a pipeline for ten minutes and never say what a bad answer looks like, or what it costs when the answer is bad and automatically retried. I want the acceptance test in the first screen of the note. For listings, acceptance is a seller pasting the text. Until I have timed that, the note says the target and the zero. ",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n77"
+      },
+      {
+        "tag": "a",
+        "depth": 5,
+        "href": "/notes/cost-of-a-successful-task.html",
+        "_type": "legacyNode",
+        "_key": "n78"
+      },
+      {
+        "tag": "text",
+        "text": "A missing measurement is a result.",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n79"
+      },
+      {
+        "tag": "text",
+        "text": " It tells the next person not to cite you.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n80"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n81"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n82"
+      },
+      {
+        "tag": "text",
+        "text": "There is a fashion for architecture diagrams that include a model as a cloud and an arrow labeled “reasoning.” I do not learn anything from the arrow. I learn from the schema on either side of it, and from the arrow that is absent: the tool you refused to give it. Refusal is the most informative line in the drawing.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n83"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n84"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n85"
+      },
+      {
+        "tag": "text",
+        "text": "This website is the small version of the argument",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n86"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n87"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n88"
+      },
+      {
+        "tag": "text",
+        "text": "You are reading static HTML, CSS, and a short script. I could have built the notes in the same Next.js and Sanity shape as Security SIP. I turned that down. I am the only author. The job is to be found, read, and believed. A document does that with fewer moving parts than an app that fetches its own sentences. The cost is copied headers and no draft workflow. The gain is that the site still says what it says if the JavaScript fails, and there is no project id to leak because there is no project.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n89"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n90"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n91"
+      },
+      {
+        "tag": "text",
+        "text": "Search is part of the same decision. One topic per URL. A title that states the claim. A description a stranger can use. Structured data that names a person and a date. I do not expect a trick to outrank a clearer page. The pages are the SEO. The script only fixes the canonical URL to whatever host actually serves them, because I will not invent a domain in the markup and point a crawler at a house I do not own.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n92"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n93"
+      },
+      {
+        "tag": "blockquote",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n94"
+      },
+      {
+        "tag": "text",
+        "text": "If the note does not answer the hard question, the meeting will, and it will answer a worse version.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n95"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n96"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n97"
+      },
+      {
+        "tag": "text",
+        "text": "In retrospect, including about this habit",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n98"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n99"
+      },
+      {
+        "tag": "p",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n100"
+      },
+      {
+        "tag": "text",
+        "text": "Writing the answer first can become a way to delay the build. The listing generator has a thorough specification and mocked routes. That is the failure mode of this virtue. The corrective is a clock and a thin vertical slice: one VIN, one part, one draft, one timestamp. The note should record the slice, not replace it. I am allowed to say that about my own rule. A practice that cannot survive contact with my unfinished project is a slogan.",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n101"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n102"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n103"
+      },
+      {
+        "tag": "text",
+        "text": "If you were about to ask",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n104"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n105"
+      },
+      {
+        "tag": "div",
+        "depth": 4,
+        "cssClass": "questions",
+        "_type": "legacyNode",
+        "_key": "n106"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n107"
+      },
+      {
+        "tag": "details",
+        "depth": 5,
+        "expanded": true,
+        "_type": "legacyNode",
+        "_key": "n108"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n109"
+      },
+      {
+        "tag": "summary",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n110"
+      },
+      {
+        "tag": "text",
+        "text": "Isn’t this just documentation?",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n111"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n112"
+      },
+      {
+        "tag": "p",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n113"
+      },
+      {
+        "tag": "text",
+        "text": "Documentation is where the answers go. The habit is asking them while the decision is still reversible. A wiki written after launch explains the system you are stuck with. A note written during the decision is part of the system.",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n114"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n115"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n116"
+      },
+      {
+        "tag": "details",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n117"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n118"
+      },
+      {
+        "tag": "summary",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n119"
+      },
+      {
+        "tag": "text",
+        "text": "What if I do not know the trade-off yet?",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n120"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n121"
+      },
+      {
+        "tag": "p",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n122"
+      },
+      {
+        "tag": "text",
+        "text": "Write the uncertainty as the answer. “I have not measured latency. The risk I am accepting is a cold start on the first call.” That sentence is more useful than a diagram with no numbers and no gaps.",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n123"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n124"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n125"
+      },
+      {
+        "tag": "details",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n126"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n127"
+      },
+      {
+        "tag": "summary",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n128"
+      },
+      {
+        "tag": "text",
+        "text": "Where do opinions about trends belong?",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n129"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n130"
+      },
+      {
+        "tag": "p",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n131"
+      },
+      {
+        "tag": "text",
+        "text": "In a note that can be wrong in public, linked to a system that shows the belief under load. The ",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n132"
+      },
+      {
+        "tag": "a",
+        "depth": 7,
+        "href": "/notes/agents-are-a-control-problem.html",
+        "_type": "legacyNode",
+        "_key": "n133"
+      },
+      {
+        "tag": "text",
+        "text": "agent piece",
+        "depth": 8,
+        "_type": "legacyNode",
+        "_key": "n134"
+      },
+      {
+        "tag": "text",
+        "text": " is an opinion. The listing generator is the constraint that keeps the opinion from floating off.",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n135"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 6,
+        "_type": "legacyNode",
+        "_key": "n136"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n137"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n138"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n139"
+      },
+      {
+        "tag": "aside",
+        "depth": 3,
+        "cssClass": "sidecard",
+        "_type": "legacyNode",
+        "_key": "n140"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n141"
+      },
+      {
+        "tag": "h2",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n142"
+      },
+      {
+        "tag": "text",
+        "text": "On this site",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n143"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n144"
+      },
+      {
+        "tag": "ul",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n145"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n146"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n147"
+      },
+      {
+        "tag": "a",
+        "depth": 6,
+        "href": "/work.html",
+        "_type": "legacyNode",
+        "_key": "n148"
+      },
+      {
+        "tag": "text",
+        "text": "Case notes",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n149"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n150"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n151"
+      },
+      {
+        "tag": "a",
+        "depth": 6,
+        "href": "/notes/agents-are-a-control-problem.html",
+        "_type": "legacyNode",
+        "_key": "n152"
+      },
+      {
+        "tag": "text",
+        "text": "Agents",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n153"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n154"
+      },
+      {
+        "tag": "li",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n155"
+      },
+      {
+        "tag": "a",
+        "depth": 6,
+        "href": "/about.html",
+        "_type": "legacyNode",
+        "_key": "n156"
+      },
+      {
+        "tag": "text",
+        "text": "About",
+        "depth": 7,
+        "_type": "legacyNode",
+        "_key": "n157"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 5,
+        "_type": "legacyNode",
+        "_key": "n158"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 4,
+        "_type": "legacyNode",
+        "_key": "n159"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 3,
+        "_type": "legacyNode",
+        "_key": "n160"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 2,
+        "_type": "legacyNode",
+        "_key": "n161"
+      },
+      {
+        "tag": "text",
+        "text": "\n",
+        "depth": 1,
+        "_type": "legacyNode",
+        "_key": "n162"
+      }
+    ]
+  }
+]

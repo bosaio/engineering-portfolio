@@ -1,0 +1,25 @@
+import {defineType, defineField} from 'sanity'
+export const siteSettings = defineType({name:'siteSettings',title:'Site settings',type:'document',fields:[
+  defineField({name: 'brandMark', title: 'Brand mark', type: 'string', validation: r => r.required()}),
+  defineField({name: 'brandName', title: 'Brand name', type: 'string', validation: r => r.required()}),
+  defineField({name: 'brandSubtitle', title: 'Brand subtitle', type: 'string', validation: r => r.required()}),
+  defineField({name: 'workLabel', title: 'Work label', type: 'string', validation: r => r.required()}),
+  defineField({name: 'notesLabel', title: 'Notes label', type: 'string', validation: r => r.required()}),
+  defineField({name: 'aboutLabel', title: 'About label', type: 'string', validation: r => r.required()}),
+  defineField({name: 'heroKicker', title: 'Hero kicker', type: 'string', validation: r => r.required()}),
+  defineField({name: 'heroHeadline', title: 'Hero headline', type: 'string', validation: r => r.required()}),
+  defineField({name: 'heroLede', title: 'Hero lede', type: 'text', validation: r => r.required()}),
+  defineField({name: 'asideOneLead', title: 'Aside one lead', type: 'string', validation: r => r.required()}),
+  defineField({name: 'asideOneText', title: 'Aside one text', type: 'text', validation: r => r.required()}),
+  defineField({name: 'asideTwoLead', title: 'Aside two lead', type: 'string', validation: r => r.required()}),
+  defineField({name: 'asideTwoText', title: 'Aside two text', type: 'text', validation: r => r.required()}),
+  defineField({name: 'notesHeading', title: 'Notes heading', type: 'string', validation: r => r.required()}),
+  defineField({name: 'notesSectionLabel', title: 'Notes section label', type: 'string', validation: r => r.required()}),
+  defineField({name: 'siteTitle', title: 'Site title', type: 'string', validation: r => r.required()}),
+  defineField({name: 'siteDescription', title: 'Site description', type: 'text', validation: r => r.required()}),
+  defineField({name: 'socialDescription', title: 'Social description', type: 'text', validation: r => r.required()}),
+  defineField({name: 'manifestShortName', title: 'Manifest short name', type: 'string', validation: r => r.required()}),
+  defineField({name: 'manifestDescription', title: 'Manifest description', type: 'text', validation: r => r.required()}),
+  defineField({name:'canonicalUrl',title:'Canonical origin (optional)',type:'url'}),
+  defineField({name:'socialImageUrl',title:'Default social image URL (optional)',type:'url'})
+]})

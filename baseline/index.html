@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orobosa Omoregie — decisions, trade-offs, and the number that mattered</title>
+  <meta name="description" content="Portfolio and notes by Orobosa Omoregie, a web application engineer working as an AI engineer and cybersecurity analyst. Case studies cover architecture, data models, costs, latency, and what to change in retrospect.">
+  <meta name="author" content="Orobosa Omoregie">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Orobosa Omoregie">
+  <meta property="og:title" content="Orobosa Omoregie — decisions, trade-offs, and the number that mattered">
+  <meta property="og:description" content="How personal systems were chosen, built, measured, and what would change in retrospect.">
+  <meta property="og:url" content="">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1c1915">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Orobosa Omoregie",
+      "jobTitle": "AI engineer and cybersecurity analyst",
+      "email": "mailto:orobosa@gmail.com",
+      "address": { "@type": "PostalAddress", "addressLocality": "San Francisco", "addressRegion": "CA", "addressCountry": "US" },
+      "sameAs": [
+        "https://github.com/bosaio",
+        "https://www.linkedin.com/in/orobosa"
+      ],
+      "knowsAbout": ["Web application engineering", "Cybersecurity", "AI engineering", "JavaScript", "React", "Next.js", "Python"]
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/index.html">
+      <span class="mark" aria-hidden="true">OO</span>
+      <span class="brand-name">Orobosa Omoregie<small>San Francisco</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" data-nav aria-label="Primary">
+      <a href="/work.html">Work</a>
+      <a href="/notes.html">Notes</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <section class="hero">
+        <div>
+          <p class="kicker">Web applications · AI systems · cybersecurity</p>
+          <h1>I write down the decision, the trade-off, and the number.</h1>
+          <p class="lede">This is the working record of how I build: what I chose, what I refused, how the data was shaped, what it cost, and what I would undo. I came up as a web application developer and web development engineer. The work now is AI engineering and cybersecurity analysis.</p>
+        </div>
+        <aside class="hero-aside">
+          <p><strong>What you will not find here</strong> is a stack list standing in for a result. A framework is a means. The page says what changed for a person using the system, and whether that change was measured or only designed for.</p>
+          <p><strong>What you will find</strong> is the question a reviewer asks after the demo: why this shape, what broke, what it costs to run, what I would do differently with the same constraints.</p>
+        </aside>
+      </section>
+      <hr class="rule">
+      <section class="section" aria-labelledby="work-heading">
+        <div class="section-head">
+          <p class="index-no">01 — Case notes</p>
+          <h2 id="work-heading">Systems, with the reasoning left in</h2>
+        </div>
+        <div class="entry-list">
+          <a class="entry" href="/work/security-sip.html">
+            <div><time datetime="2025-11">Nov 2025</time><br><span class="tag measured">Measured</span></div>
+            <div>
+              <h3>Security SIP</h3>
+              <p>A cybersecurity blog on Next.js and Sanity, then a pass that treated the repository itself as the system under test. Hardcoded project identifiers and a default password in the docs were the actual defects.</p>
+            </div>
+            <span class="meta">Architecture<br>Secrets<br>Content model</span>
+          </a>
+          <a class="entry" href="/work/suplg.html">
+            <div><time datetime="2025-01">Jan 2025</time><br><span class="tag target">Design target</span></div>
+            <div>
+              <h3>Used-parts listing generator</h3>
+              <p>An AI-assisted listing tool for Facebook Marketplace. The useful object is not the paragraph the model writes. It is a vehicle record, a part record, a price band, and an edit log a seller can defend.</p>
+            </div>
+            <span class="meta">Data model<br>Cost<br>Latency</span>
+          </a>
+          <a class="entry" href="/work/production-systems.html">
+            <div><time datetime="2017">2017–2024</time><br><span class="tag note">Employment</span></div>
+            <div>
+              <h3>Browser product and an internal API</h3>
+              <p>At Authentic8 I built browser features and extensions on a Chromium codebase. At Orion Labs I moved scattered lambdas onto an internal Python API and shipped the first widely used customer-service and sales tool.</p>
+            </div>
+            <span class="meta">Legacy code<br>Service boundary</span>
+          </a>
+        </div>
+        <p><a href="/work.html">All case notes</a></p>
+      </section>
+      <section class="section" aria-labelledby="notes-heading">
+        <div class="section-head">
+          <p class="index-no">02 — Independent notes</p>
+          <h2 id="notes-heading">Takes I am willing to argue</h2>
+        </div>
+        <div class="entry-list">
+          <a class="entry" href="/notes/agents-are-a-control-problem.html">
+            <time datetime="2026-11-12">Nov 2026</time>
+            <div>
+              <h3>Agents are a control problem</h3>
+              <p>The model is no longer the scarce part. Authority, stop conditions, and the cost of a loop that will not quit are.</p>
+            </div>
+            <span class="meta">AI</span>
+          </a>
+          <a class="entry" href="/notes/cost-of-a-successful-task.html">
+            <time datetime="2026-10-02">Oct 2026</time>
+            <div>
+              <h3>Cost per successful task</h3>
+              <p>Token price and model latency are the wrong invoices. The number that survives a budget meeting is the cost of a finished, accepted result.</p>
+            </div>
+            <span class="meta">Measurement</span>
+          </a>
+          <a class="entry" href="/notes/write-the-answer-first.html">
+            <time datetime="2026-08-18">Aug 2026</time>
+            <div>
+              <h3>Write the answer before the architecture</h3>
+              <p>People ask which framework you used when they mean whether the system is safe to run, cheap to change, and honest about what it measured.</p>
+            </div>
+            <span class="meta">Practice</span>
+          </a>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="faq-heading">
+        <div class="section-head">
+          <p class="index-no">03 — Before you ask</p>
+          <h2 id="faq-heading">Questions this site is built to answer</h2>
+        </div>
+        <div class="questions">
+          <details open>
+            <summary>Are you a web developer, a security analyst, or an AI engineer?</summary>
+            <p>The sequence is the point. I spent years as a web application developer and web development engineer, shipping JavaScript, React, and Node systems, including browser features on a Chromium product. Security analysis is how I read a change before it ships. AI engineering is the current practice: models inside a boundary I can explain, with a cost and a failure mode written down. The three are one job when the system can spend money, touch credentials, or talk to a user.</p>
+          </details>
+          <details>
+            <summary>Why is this site plain HTML, CSS, and JavaScript?</summary>
+            <p>The content is the product. A document that search engines and readers can fetch without a runtime is the right architecture for a portfolio and a blog. I use frameworks when the product has state, accounts, or a server contract. This one has essays. The trade-off is duplication of the header across pages, which I accept so the markup stays readable with JavaScript off.</p>
+          </details>
+          <details>
+            <summary>Which numbers on this site were actually measured?</summary>
+            <p>Each figure is labeled. “Measured” means a result recorded in the work: the Security SIP review moved the repo from hardcoded credentials to none left in the tree, and earlier operations work at NAIC changed test-load and training-time numbers that are on the <a href="/about.html">about page</a>. “Design target” means a goal the system was shaped around and not yet timed in production. The used-parts generator’s “under two minutes” is a target. I would rather show a zero than invent a latency chart.</p>
+          </details>
+          <details>
+            <summary>Can I see production code from former employers?</summary>
+            <p>No. Authentic8 and Orion Labs stay at the decision level: what boundary moved, and why a rewrite was the wrong first move. Personal projects carry the schemas, the options I rejected, and the retrospect.</p>
+          </details>
+          <details>
+            <summary>How do you want to be contacted?</summary>
+            <p>Email <a href="mailto:orobosa@gmail.com">orobosa@gmail.com</a>. Code is at <a href="https://github.com/bosaio">github.com/bosaio</a>. Background is on <a href="https://www.linkedin.com/in/orobosa">LinkedIn</a>.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p>Orobosa Omoregie · San Francisco<br>AI engineer and cybersecurity analyst</p>
+      <div class="footer-links">
+        <a href="mailto:orobosa@gmail.com">Email</a>
+        <a href="https://github.com/bosaio">GitHub</a>
+        <a href="https://www.linkedin.com/in/orobosa">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/site.js"></script>
+</body>
+</html>

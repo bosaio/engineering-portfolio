@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Write the answer before the architecture — a note by Orobosa Omoregie</title>
+  <meta name="description" content="People ask which stack you used when they mean what you rejected, what it cost, and what you would undo. Write those answers into the note.">
+  <meta name="author" content="Orobosa Omoregie">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Write the answer before the architecture">
+  <meta property="og:description" content="The questions show up anyway. A case note should answer them before the meeting does.">
+  <meta property="og:url" content="">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1c1915">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Write the answer before the architecture",
+    "datePublished": "2026-08-18",
+    "dateModified": "2026-12-04",
+    "author": { "@type": "Person", "name": "Orobosa Omoregie" },
+    "description": "Put the decision, the trade-off, the measurement, and the retrospect in the note. The stack list can wait.",
+    "url": ""
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/index.html">
+      <span class="mark" aria-hidden="true">OO</span>
+      <span class="brand-name">Orobosa Omoregie<small>San Francisco</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" data-nav aria-label="Primary">
+      <a href="/work.html">Work</a>
+      <a href="/notes.html" aria-current="page">Notes</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <header class="page-hero">
+        <p class="crumb"><a href="/notes.html">Notes</a> · 18 Aug 2026</p>
+        <h1>Write the answer before the architecture</h1>
+        <p class="lede">The questions arrive whether or not you leave room for them. A useful note answers them in the order a skeptical reader asks.</p>
+      </header>
+      <div class="layout">
+        <article class="prose">
+          <p>Most project write-ups open with a logo line. Next, React, a database, a cloud. I have used those tools, and the line still tells me almost nothing. I want to know what you refused, what you thought would hurt, whether you measured the hurt, and what you would rip out if you started on a Monday with the same constraints and a worse mood.</p>
+          <p>That is the order of this site. It is also the order I want in a design review. The stack is a paragraph near the middle, after the decision that made the stack relevant. Otherwise the review becomes a tour of dependencies, and the risk hides in a sentence nobody reads.</p>
+          <h2>The questions, so you can write them first</h2>
+          <ol>
+            <li>What job does a person finish, in one sentence, that they could not finish as well before?</li>
+            <li>What did you decide, and which real alternative did you turn down?</li>
+            <li>Where is the authority? Who or what is allowed to write, send, delete, or spend?</li>
+            <li>What is the data shape, and which field exists so a later query or a later audit does not require a migration story?</li>
+            <li>What did it cost, and how long did the accepted task take? If you did not measure, say you did not.</li>
+            <li>What would you change, knowing the outcome, without pretending you knew it then?</li>
+          </ol>
+          <p>I stole the discipline from work that was not glamorous. QA steps. A test database that either held more load or did not. A setup guide that either contained <code>admin123</code> or did not. Binary checks age better than narratives. When I <a href="/work/security-sip.html">reviewed Security SIP</a>, the question was not “is the blog modern.” It was “which strings in this tree are live credentials.” The architecture discussion was allowed to resume after that search came back empty.</p>
+          <h2>Why this is a security practice</h2>
+          <p>Attackers and reviewers ask the same uncomfortable question: what did you assume would stay private? Documentation is a common answer, and people bristle, because the README does not look like an asset. It is an asset the moment it contains a project id, a sample password, or a connection string that “is only for local.” Writing the answer first means the threat model is a section, not a mood you add before launch.</p>
+          <p>On a browser product, the early answer is “what can this extension read that the page can influence?” I did not always write that sentence down. I <a href="/work/production-systems.html">wish I had</a>. The feature still shipped through review. The reasoning lived in people’s heads, which is a single point of failure with good benefits and no bus factor.</p>
+          <h2>Why this is an AI practice</h2>
+          <p>Model work arrives with extra vocabulary and the same gaps. A team will describe a pipeline for ten minutes and never say what a bad answer looks like, or what it costs when the answer is bad and automatically retried. I want the acceptance test in the first screen of the note. For listings, acceptance is a seller pasting the text. Until I have timed that, the note says the target and the zero. <a href="/notes/cost-of-a-successful-task.html">A missing measurement is a result.</a> It tells the next person not to cite you.</p>
+          <p>There is a fashion for architecture diagrams that include a model as a cloud and an arrow labeled “reasoning.” I do not learn anything from the arrow. I learn from the schema on either side of it, and from the arrow that is absent: the tool you refused to give it. Refusal is the most informative line in the drawing.</p>
+          <h2>This website is the small version of the argument</h2>
+          <p>You are reading static HTML, CSS, and a short script. I could have built the notes in the same Next.js and Sanity shape as Security SIP. I turned that down. I am the only author. The job is to be found, read, and believed. A document does that with fewer moving parts than an app that fetches its own sentences. The cost is copied headers and no draft workflow. The gain is that the site still says what it says if the JavaScript fails, and there is no project id to leak because there is no project.</p>
+          <p>Search is part of the same decision. One topic per URL. A title that states the claim. A description a stranger can use. Structured data that names a person and a date. I do not expect a trick to outrank a clearer page. The pages are the SEO. The script only fixes the canonical URL to whatever host actually serves them, because I will not invent a domain in the markup and point a crawler at a house I do not own.</p>
+          <blockquote>If the note does not answer the hard question, the meeting will, and it will answer a worse version.</blockquote>
+          <h2>In retrospect, including about this habit</h2>
+          <p>Writing the answer first can become a way to delay the build. The listing generator has a thorough specification and mocked routes. That is the failure mode of this virtue. The corrective is a clock and a thin vertical slice: one VIN, one part, one draft, one timestamp. The note should record the slice, not replace it. I am allowed to say that about my own rule. A practice that cannot survive contact with my unfinished project is a slogan.</p>
+          <h2>If you were about to ask</h2>
+          <div class="questions">
+            <details open>
+              <summary>Isn’t this just documentation?</summary>
+              <p>Documentation is where the answers go. The habit is asking them while the decision is still reversible. A wiki written after launch explains the system you are stuck with. A note written during the decision is part of the system.</p>
+            </details>
+            <details>
+              <summary>What if I do not know the trade-off yet?</summary>
+              <p>Write the uncertainty as the answer. “I have not measured latency. The risk I am accepting is a cold start on the first call.” That sentence is more useful than a diagram with no numbers and no gaps.</p>
+            </details>
+            <details>
+              <summary>Where do opinions about trends belong?</summary>
+              <p>In a note that can be wrong in public, linked to a system that shows the belief under load. The <a href="/notes/agents-are-a-control-problem.html">agent piece</a> is an opinion. The listing generator is the constraint that keeps the opinion from floating off.</p>
+            </details>
+          </div>
+        </article>
+        <aside class="sidecard">
+          <h2>On this site</h2>
+          <ul>
+            <li><a href="/work.html">Case notes</a></li>
+            <li><a href="/notes/agents-are-a-control-problem.html">Agents</a></li>
+            <li><a href="/about.html">About</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p>Orobosa Omoregie · Note</p>
+      <div class="footer-links"><a href="/notes.html">All notes</a></div>
+    </div>
+  </footer>
+  <script src="/js/site.js"></script>
+</body>
+</html>

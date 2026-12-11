@@ -1,0 +1,10 @@
+{
+  "name": "Orobosa Omoregie",
+  "short_name": "Orobosa",
+  "description": "Case notes and essays from a web application engineer working as an AI engineer and cybersecurity analyst.",
+  "start_url": "/index.html",
+  "display": "browser",
+  "background_color": "#f3ecdf",
+  "theme_color": "#1c1915",
+  "lang": "en"
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browser features and an internal API — Authentic8 and Orion Labs</title>
+  <meta name="description" content="What Orobosa Omoregie can say about production web work at Authentic8 and Orion Labs: extending a Chromium product, and replacing scattered lambdas with an internal Python API.">
+  <meta name="author" content="Orobosa Omoregie">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Browser features and an internal API">
+  <meta property="og:description" content="Employment case note. Decisions at the boundary, without unpublished internals.">
+  <meta property="og:url" content="">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1c1915">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Browser features and an internal API",
+    "author": { "@type": "Person", "name": "Orobosa Omoregie" },
+    "datePublished": "2026-12-04",
+    "description": "Decision-level notes on web application work at Authentic8 and Orion Labs.",
+    "url": ""
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/index.html">
+      <span class="mark" aria-hidden="true">OO</span>
+      <span class="brand-name">Orobosa Omoregie<small>San Francisco</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" data-nav aria-label="Primary">
+      <a href="/work.html" aria-current="page">Work</a>
+      <a href="/notes.html">Notes</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <header class="page-hero">
+        <p class="crumb"><a href="/work.html">Work</a> · Employment</p>
+        <h1>Extend the product the user already has open</h1>
+        <p class="lede">Two production stretches, told at the altitude I can defend in public. No internal diagrams, no invented latency, no customer names. The decisions are the part worth keeping.</p>
+      </header>
+      <div class="layout">
+        <article class="prose">
+          <h2>Authentic8 — features on a browser, not beside it</h2>
+          <p>From December 2018 I was a software engineer at Authentic8. The product surface I worked on was the browser itself: features and web extensions in JavaScript and Node, on a Chromium platform, including a legacy codebase that already had opinions about sessions, identity, and what a page is allowed to do. I also lived in the ordinary engineering loop of that team: review, and sprint planning that had to say no.</p>
+          <h3>The decision</h3>
+          <p>When a customer needs a workflow, the cheap-looking option is a separate web app that asks them to change tabs, accounts, and habits. The option I kept taking was to put the behavior where the work already happened: in the browser session. An extension or a browser feature can see the page the user sees. That proximity is the value. It is also the risk. You have moved closer to credentials, cookies, and navigation. The design review is a privilege review whether or not anyone labels it that way.</p>
+          <h3>The trade-off I accepted</h3>
+          <p>Legacy code is slower to change and faster to ship safely than a rewrite that throws away the session model. A rewrite feels like architecture. It is usually a plan to relearn every edge case under a deadline. I learned to budget time for reading the existing path, and to make the new feature look like the old ones so the next reviewer could find it. The cost is aesthetic. The payment is that review stays possible.</p>
+          <p>I do not publish timing numbers from that product. The measurable discipline was elsewhere: a change had to survive review by people who knew the legacy path better than I did. If I could not explain the failure mode, it was not ready. That is a gate, not a metric, and I am not going to pretend it is a percentile.</p>
+          <h3>In retrospect</h3>
+          <p>I would have written the threat note in the same patch as the feature note. What the extension can read. What it stores. What happens if the page is hostile. On a browser product those sentences are the design. Leaving them implicit made security a follow-up, and follow-ups lose to the next sprint. The habit I use now, on <a href="/work/security-sip.html">Security SIP</a> and in the <a href="/notes/agents-are-a-control-problem.html">agent note</a>, is the one I wish I had been stricter about then: name the authority before you praise the interface.</p>
+
+          <h2>Orion Labs — one internal API instead of a handful of lambdas</h2>
+          <p>From February 2017 to December 2018 I was a web application engineer at Orion Labs. I built features across three large React, Redux, and Node codebases. The structural change I still think about is smaller than a feature list: lambdas moved onto an internal API written in Python and Flask. Around that boundary I built the company’s first internal tool that customer service and sales actually used widely.</p>
+          <h3>The decision</h3>
+          <p>A lambda is a fine place to answer one question once. It is a poor place to be the shared contract for “who is this customer and what are we allowed to do for them.” Each function grows its own auth check, its own logging, its own idea of the payload. Support staff feel that as a tool that sometimes works. Engineers feel it as an incident with no single log line.</p>
+          <p>An internal API is a tax. Someone owns deploys, errors, and the schema. I paid that tax because customer service and sales needed one noun for the account, not a treasure map of functions. Flask was the right weight: a Python service the migration could fit in, without standing up a platform to justify itself. The front ends stayed in React and Redux. The split was deliberate. UI state and the customer contract are different lifetimes. Redux is a reasonable place for the first and a bad source of truth for the second.</p>
+          <h3>What I will not invent</h3>
+          <p>I will not quote a latency delta, a dollar figure, or a ticket-deflection rate for that migration. I did not keep a public measurement, and a remembered impression is not a result. What I can say is qualitative and checkable against the kind of system it was: after the move, a support workflow had a service to call and a tool in front of it, instead of a path only the person who wrote the lambda could trace. “Widely used” is the adoption claim I am willing to repeat, because it was the point of the tool and it held.</p>
+          <h3>Trade-offs</h3>
+          <table>
+            <thead>
+              <tr><th></th><th>Lambdas, left in place</th><th>Internal API</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Time to first endpoint</td><td>Shorter. One function, one deploy.</td><td>Longer. A service has to exist before the second caller benefits.</td></tr>
+              <tr><td>Cost shape</td><td>Cheap while idle, surprising when each workflow is a cold start.</td><td>A process you run even when support is quiet. Predictable, not free.</td></tr>
+              <tr><td>Latency shape</td><td>Many small hops, uneven starts.</td><td>One hop you can log. You own the tail.</td></tr>
+              <tr><td>Change safety</td><td>Easy to ship a private variation.</td><td>A contract review. Slower, and the tool and the product stop drifting apart.</td></tr>
+            </tbody>
+          </table>
+          <h3>In retrospect</h3>
+          <p>I would have defined the support tool’s three screens before migrating the last lambda. The API became real when a person used it every day. Endpoints without a screen are a second backlog. I would also have picked the five fields support needed on the first view and refused the rest until someone asked twice. Internal tools die by becoming admin panels for the entire schema. The first version worked because it was a workflow, not a database browser.</p>
+          <p>The same line shows up in the <a href="/work/suplg.html">listing generator</a>: do not make accounts, caches, and market feeds real until the human task is real. At Orion the human task was already real, which is why the API was worth it and a rewrite of the three front ends was not.</p>
+          <h2>If you were about to ask</h2>
+          <div class="questions">
+            <details open>
+              <summary>Can you show the code?</summary>
+              <p>No. Those codebases belong to the employers. The personal projects are where schemas and file-level decisions are written down. This page is here so the employment years are not a blank title on a résumé.</p>
+            </details>
+            <details>
+              <summary>Why call yourself a web application developer and a web development engineer?</summary>
+              <p>Because both titles were accurate and they were different days. Orion was web applications: React, Redux, Node, an internal tool with screens. Authentic8 was web development on a browser platform: extensions and browser features, JavaScript and Node, close to Chromium. I use both phrases so a reader does not flatten the work into “frontend.”</p>
+            </details>
+            <details>
+              <summary>How does this connect to security analysis?</summary>
+              <p>A browser extension is a privilege decision. An internal API is an authorization decision. I did not hold a separate security-analyst title on those teams. The analysis was part of building the feature. The work I want now names that half of the job instead of leaving it as an unspoken review comment. See <a href="/about.html">about</a>.</p>
+            </details>
+          </div>
+        </article>
+        <aside class="sidecard">
+          <h2>Scope</h2>
+          <p>Employment notes. Decisions and trade-offs only. No customer data, no internal metrics presented as fact.</p>
+          <p><a href="/work/suplg.html">← Listing generator</a></p>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p>Orobosa Omoregie</p>
+      <div class="footer-links"><a href="/work.html">All work</a> <a href="/about.html">About</a></div>
+    </div>
+  </footer>
+  <script src="/js/site.js"></script>
+</body>
+</html>

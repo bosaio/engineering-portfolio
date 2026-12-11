@@ -1,0 +1,2 @@
+# ADR 005: provisional dependency-free template assembly
+Status: provisional. Nunjucks installation failed because npm registry DNS was unavailable. Use a minimal Node assembly layer for trusted local HTML only; reassess Nunjucks before Sanity integration. No runtime frontend framework. Trade-off: no general template language or automatic escaping of trusted slots; untrusted CMS content must use explicit safe serializers.

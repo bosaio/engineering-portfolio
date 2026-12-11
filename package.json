@@ -1,0 +1,1 @@
+{"name":"portfolio-foundation","version":"0.1.0","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"build":"node scripts/build.js","test":"node --test","validate":"node --test","dev":"python3 -m http.server 8765 --directory dist"}}
